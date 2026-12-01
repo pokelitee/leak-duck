@@ -1,38 +1,74 @@
 {
     "1-Star Raids": [
         {
-            "name": "Sun Crown Pikachu",
+            "name": "Staryu",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fGOFEST_2024_STIARA.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm120.icon.png",
             "tier": 1,
             "cp_range": {
-                "min": 493,
-                "max": 536
+                "min": 613,
+                "max": 661
             },
             "boosted_cp_range": {
-                "min": 616,
-                "max": 670
+                "min": 766,
+                "max": 826
             },
             "types": [
-                "Electric"
+                "Water"
             ],
             "is_shadow": false
         },
         {
-            "name": "Moon Crown Pikachu",
+            "name": "Munna",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fGOFEST_2024_MTIARA.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm517.icon.png",
             "tier": 1,
             "cp_range": {
-                "min": 493,
-                "max": 536
+                "min": 605,
+                "max": 654
             },
             "boosted_cp_range": {
-                "min": 616,
-                "max": 670
+                "min": 757,
+                "max": 818
             },
             "types": [
-                "Electric"
+                "Psychic"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Gothita",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm574.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 500,
+                "max": 543
+            },
+            "boosted_cp_range": {
+                "min": 625,
+                "max": 679
+            },
+            "types": [
+                "Psychic"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Komala",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 1403,
+                "max": 1475
+            },
+            "boosted_cp_range": {
+                "min": 1754,
+                "max": 1844
+            },
+            "types": [
+                "Normal"
             ],
             "is_shadow": false
         },
@@ -112,38 +148,58 @@
     ],
     "3-Star Raids": [
         {
-            "name": "Espeon wearing a sun scarf",
+            "name": "Clefable",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm196.fGOFEST_2024_SSCARF.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm36.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1730,
-                "max": 1811
+                "min": 1322,
+                "max": 1392
             },
             "boosted_cp_range": {
-                "min": 2162,
-                "max": 2264
+                "min": 1653,
+                "max": 1741
             },
             "types": [
-                "Psychic"
+                "Fairy"
             ],
             "is_shadow": false
         },
         {
-            "name": "Umbreon wearing a moon scarf",
+            "name": "Drampa",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm197.fGOFEST_2024_MSCARF.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1153,
-                "max": 1221
+                "min": 1588,
+                "max": 1665
             },
             "boosted_cp_range": {
-                "min": 1442,
-                "max": 1526
+                "min": 1985,
+                "max": 2081
             },
             "types": [
-                "Dark"
+                "Normal",
+                "Dragon"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Wyrdeer",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm899.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 1486,
+                "max": 1561
+            },
+            "boosted_cp_range": {
+                "min": 1858,
+                "max": 1952
+            },
+            "types": [
+                "Normal",
+                "Psychic"
             ],
             "is_shadow": false
         },
@@ -297,77 +353,21 @@
     ],
     "Mega Raids": [
         {
-            "name": "Mega Beedrill",
+            "name": "Mega Metagross",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm15.fMEGA.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.icon.png",
             "tier": "Mega Raids",
             "cp_range": {
-                "min": 994,
-                "max": 1054
+                "min": 2078,
+                "max": 2166
             },
             "boosted_cp_range": {
-                "min": 1242,
-                "max": 1318
+                "min": 2598,
+                "max": 2708
             },
             "types": [
-                "Bug",
-                "Poison"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Mega Houndoom",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm229.fMEGA.icon.png",
-            "tier": "Mega Raids",
-            "cp_range": {
-                "min": 1432,
-                "max": 1505
-            },
-            "boosted_cp_range": {
-                "min": 1790,
-                "max": 1882
-            },
-            "types": [
-                "Dark",
-                "Fire"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Mega Sableye",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm302.fMEGA.icon.png",
-            "tier": "Mega Raids",
-            "cp_range": {
-                "min": 789,
-                "max": 843
-            },
-            "boosted_cp_range": {
-                "min": 986,
-                "max": 1054
-            },
-            "types": [
-                "Dark",
-                "Ghost"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Mega Manectric",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm310.fMEGA.icon.png",
-            "tier": "Mega Raids",
-            "cp_range": {
-                "min": 1267,
-                "max": 1337
-            },
-            "boosted_cp_range": {
-                "min": 1585,
-                "max": 1672
-            },
-            "types": [
-                "Electric"
+                "Steel",
+                "Psychic"
             ],
             "is_shadow": false
         }

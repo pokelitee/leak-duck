@@ -1,4 +1,102 @@
 {
+    "Tropical Paradise Tasks": [
+        {
+            "task": "Catch 10 Water-type Pokémon",
+            "rewards": [
+                {
+                    "type": "encounter",
+                    "name": "Psyduck",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm54.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Tentacool",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm72.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Shellder",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm90.icon.png"
+                }
+            ]
+        },
+        {
+            "task": "Catch 20 Grass- or Water-type Pokémon",
+            "rewards": [
+                {
+                    "type": "encounter",
+                    "name": "Slowbro",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm80.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Ludicolo",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm272.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Breloom",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm286.icon.png"
+                }
+            ]
+        },
+        {
+            "task": "Power up Water-type Pokémon 10 times",
+            "rewards": [
+                {
+                    "type": "resource",
+                    "name": "Slowbro Mega Energy",
+                    "quantity": 25,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/mega_energy/Slowbro Mega Energy.png"
+                }
+            ]
+        },
+        {
+            "task": "Win a raid",
+            "rewards": [
+                {
+                    "type": "encounter",
+                    "name": "Shellder",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm90.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Cloyster",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm91.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Staryu",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm120.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Starmie",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm121.icon.png"
+                }
+            ]
+        }
+    ],
     "Twilight Wishes Tasks": [
         {
             "task": "Catch 10 Pokémon",
@@ -482,48 +580,6 @@
             "task": "Catch 10 Grass-type Pokémon",
             "rewards": [
                 {
-                    "type": "encounter",
-                    "name": "Sunkern",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm191.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Seedot",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm273.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Shroomish",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm285.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Petilil",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm548.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Skiddo",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm672.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Smoliv",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm928.icon.png"
-                },
-                {
                     "type": "resource",
                     "name": "Sceptile Mega Energy",
                     "quantity": 10,
@@ -558,100 +614,6 @@
                     "name": "Stardust",
                     "quantity": 500,
                     "asset_url": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
-                }
-            ]
-        },
-        {
-            "task": "Catch 10 Ghost-type Pokémon",
-            "rewards": [
-                {
-                    "type": "encounter",
-                    "name": "Gastly",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm92.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Shuppet",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm353.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Duskull",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm355.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Drifloon",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm425.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Yamask",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm562.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Golett",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm622.icon.png"
-                }
-            ]
-        },
-        {
-            "task": "Catch 10 Dark-type Pokémon",
-            "rewards": [
-                {
-                    "type": "encounter",
-                    "name": "Murkrow",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm198.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Sneasel",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm215.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Poochyena",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm261.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Purrloin",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm509.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Inkay",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm686.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Nickit",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm827.icon.png"
                 }
             ]
         },
@@ -740,6 +702,55 @@
         {
             "task": "Catch 10 Normal-type Pokémon",
             "rewards": [
+                {
+                    "type": "encounter",
+                    "name": "Meowth",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm52.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Sentret",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm161.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Teddiursa",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm216.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Stantler",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm234.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Lillipup",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm506.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Minccino",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm572.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Wooloo",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm831.icon.png"
+                },
                 {
                     "type": "resource",
                     "name": "Pidgeot Mega Energy",
@@ -929,6 +940,100 @@
                     "asset_url": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
                 }
             ]
+        },
+        {
+            "task": "Catch 10 Flying-type Pokémon",
+            "rewards": [
+                {
+                    "type": "encounter",
+                    "name": "Pidgey",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm16.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Doduo",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm84.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Yanma",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm193.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Wingull",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm278.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Pidove",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm519.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Woobat",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm527.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Pikipek",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm731.icon.png"
+                }
+            ]
+        },
+        {
+            "task": "Catch 10 Ice-type Pokémon",
+            "rewards": [
+                {
+                    "type": "encounter",
+                    "name": "Swinub",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm220.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Snorunt",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm361.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Spheal",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm363.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Snover",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm459.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Vanillite",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm582.icon.png"
+                }
+            ]
         }
     ],
     "Throwing Tasks": [
@@ -937,17 +1042,17 @@
             "rewards": [
                 {
                     "type": "encounter",
-                    "name": "Alolan Geodude",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm74.fALOLA.icon.png"
-                },
-                {
-                    "type": "encounter",
                     "name": "Electabuzz",
                     "shiny_available": false,
                     "cp_range": null,
                     "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm125.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Magmar",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm126.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -972,10 +1077,10 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Dusclops",
+                    "name": "Shuppet",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm356.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm353.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -1012,10 +1117,10 @@
             "rewards": [
                 {
                     "type": "encounter",
-                    "name": "Magmar",
+                    "name": "Spearow",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm126.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm21.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -1026,59 +1131,59 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Sunkern",
+                    "name": "Taillow",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm191.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm276.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Nuzleaf",
+                    "name": "Wailmer",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm274.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm320.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Roggenrola",
+                    "name": "Swablu",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm524.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm333.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Galarian Stunfisk",
+                    "name": "Bidoof",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm618.fGALARIAN.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm399.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Stunfisk",
+                    "name": "Fletchling",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm618.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm661.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Trumbeak",
+                    "name": "Yungoos",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm732.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm734.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Mareanie",
+                    "name": "Stufful",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm747.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm759.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Nymble",
+                    "name": "Wimpod",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm919.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm767.icon.png"
                 }
             ]
         },
@@ -1087,10 +1192,10 @@
             "rewards": [
                 {
                     "type": "encounter",
-                    "name": "Dratini",
+                    "name": "Beldum",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm147.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm374.icon.png"
                 }
             ]
         },
@@ -1401,17 +1506,17 @@
             "rewards": [
                 {
                     "type": "encounter",
-                    "name": "Spinda 4",
+                    "name": "Spinda 6",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm327.f03.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm327.f05.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Spinda 5",
+                    "name": "Spinda 7",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm327.f04.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm327.f06.icon.png"
                 }
             ]
         },
@@ -1497,19 +1602,15 @@
     ],
     "Battling Tasks": [
         {
-            "task": "Battle in a raid",
-            "rewards": [
-                {
-                    "type": "item",
-                    "name": "Rare Candy",
-                    "quantity": 1,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/items/Rare Candy.png"
-                }
-            ]
-        },
-        {
             "task": "Win a raid",
             "rewards": [
+                {
+                    "type": "encounter",
+                    "name": "Magneton",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm82.icon.png"
+                },
                 {
                     "type": "encounter",
                     "name": "Lapras",
@@ -1554,6 +1655,13 @@
                 },
                 {
                     "type": "encounter",
+                    "name": "Vibrava",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm329.icon.png"
+                },
+                {
+                    "type": "encounter",
                     "name": "Sealeo",
                     "shiny_available": false,
                     "cp_range": null,
@@ -1568,13 +1676,6 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Luxio",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm404.icon.png"
-                },
-                {
-                    "type": "encounter",
                     "name": "Gabite",
                     "shiny_available": false,
                     "cp_range": null,
@@ -1582,22 +1683,21 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Lampent",
+                    "name": "Tranquill",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm608.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm520.icon.png"
                 },
                 {
-                    "type": "encounter",
-                    "name": "Fletchinder",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm662.icon.png"
+                    "type": "item",
+                    "name": "Rare Candy",
+                    "quantity": 1,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/items/Rare Candy.png"
                 }
             ]
         },
         {
-            "task": "Battle in 3 raids",
+            "task": "Win 3 raids",
             "rewards": [
                 {
                     "type": "item",
@@ -1699,38 +1799,45 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Galarian Ponyta",
+                    "name": "Poliwag",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm77.fGALARIAN.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm60.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Ponyta",
+                    "name": "Drowzee",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm77.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm96.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Galarian Slowpoke",
+                    "name": "Hisuian Voltorb",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm79.fGALARIAN.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm100.fHISUIAN.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Slowpoke",
+                    "name": "Voltorb",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm79.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm100.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Lapras",
+                    "name": "Lickitung",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm131.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm108.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Natu",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm177.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -1741,17 +1848,10 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Electrike",
+                    "name": "Barboach",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm309.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Wailmer",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm320.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm339.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -1767,10 +1867,10 @@
             "rewards": [
                 {
                     "type": "encounter",
-                    "name": "Alolan Marowak",
+                    "name": "Alolan Exeggutor",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm105.fALOLA.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm103.fALOLA.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -1781,10 +1881,17 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Noctowl",
+                    "name": "Ledian",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm164.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm166.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Ariados",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm168.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -1802,17 +1909,17 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Lileep",
+                    "name": "Cranidos",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm345.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm408.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Anorith",
+                    "name": "Shieldon",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm347.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm410.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -1837,24 +1944,10 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Cubchoo",
+                    "name": "Espurr",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm613.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Stufful",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm759.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Wimpod",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm767.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm677.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -1966,21 +2059,42 @@
             ]
         },
         {
-            "task": "Spin 5 PokéStops",
+            "task": "Spin 5 PokéStops or Gyms",
             "rewards": [
-                {
-                    "type": "encounter",
-                    "name": "Alolan Sandshrew",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm27.fALOLA.icon.png"
-                },
                 {
                     "type": "encounter",
                     "name": "Sandshrew",
                     "shiny_available": false,
                     "cp_range": null,
                     "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm27.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Growlithe",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm58.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Hisuian Growlithe",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm58.fHISUIAN.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Galarian Slowpoke",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm79.fGALARIAN.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Slowpoke",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm79.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -2002,13 +2116,6 @@
                     "shiny_available": false,
                     "cp_range": null,
                     "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm263.fGALARIAN.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Zigzagoon",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm263.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -2068,10 +2175,10 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Arrokuda",
+                    "name": "Yamper",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm846.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm835.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -2086,39 +2193,6 @@
                     "shiny_available": false,
                     "cp_range": null,
                     "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm932.icon.png"
-                }
-            ]
-        },
-        {
-            "task": "Spin 5 PokéStops or Gyms",
-            "rewards": [
-                {
-                    "type": "encounter",
-                    "name": "Growlithe",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm58.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Hisuian Growlithe",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm58.fHISUIAN.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Galarian Slowpoke",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm79.fGALARIAN.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Slowpoke",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm79.icon.png"
                 }
             ]
         },
@@ -2155,10 +2229,10 @@
             "rewards": [
                 {
                     "type": "encounter",
-                    "name": "Seadra",
+                    "name": "Rapidash",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm117.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm78.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -2169,17 +2243,10 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Ursaring",
+                    "name": "Octillery",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm217.icon.png"
-                },
-                {
-                    "type": "encounter",
-                    "name": "Magcargo",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm219.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm224.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -2190,17 +2257,17 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Whirlipede",
+                    "name": "Cacturne",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm544.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm332.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Eelektrik",
+                    "name": "Zebstrika",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm603.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm523.icon.png"
                 },
                 {
                     "type": "encounter",
@@ -2448,31 +2515,31 @@
             "rewards": [
                 {
                     "type": "encounter",
-                    "name": "Poliwhirl",
+                    "name": "Lombre",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm61.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm271.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Kadabra",
+                    "name": "Nuzleaf",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm64.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm274.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Machoke",
+                    "name": "Luxio",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm67.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm404.icon.png"
                 },
                 {
                     "type": "encounter",
-                    "name": "Haunter",
+                    "name": "Eelektrik",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm93.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm603.icon.png"
                 }
             ]
         }
@@ -2483,13 +2550,6 @@
             "rewards": [
                 {
                     "type": "encounter",
-                    "name": "Arbok",
-                    "shiny_available": false,
-                    "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm24.icon.png"
-                },
-                {
-                    "type": "encounter",
                     "name": "Meowth",
                     "shiny_available": false,
                     "cp_range": null,
@@ -2497,10 +2557,17 @@
                 },
                 {
                     "type": "encounter",
-                    "name": "Weezing",
+                    "name": "Frillish",
                     "shiny_available": false,
                     "cp_range": null,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm110.icon.png"
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm592.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Inkay",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm686.icon.png"
                 }
             ]
         }
@@ -2508,23 +2575,6 @@
     "Sponsored Tasks": [
         {
             "task": "Catch 8 Pokémon",
-            "rewards": [
-                {
-                    "type": "item",
-                    "name": "Rare Candy",
-                    "quantity": 1,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/items/Rare Candy.png"
-                },
-                {
-                    "type": "item",
-                    "name": "Stardust",
-                    "quantity": 1000,
-                    "asset_url": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
-                }
-            ]
-        },
-        {
-            "task": "Send 3 Gifts to friends",
             "rewards": [
                 {
                     "type": "item",
