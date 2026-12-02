@@ -177,9 +177,10 @@ class EventPageScraper:
 
         # Final cleanup - move bonuses to details if it exists
         if "bonuses" in event_details["details"]:
-            event_details["details"]["bonuses"] = sorted(
-                list(set(event_details["details"]["bonuses"]))
-            )
+            bonuses = event_details["details"]["bonuses"]
+            texts = sorted({bonus for bonus in bonuses if isinstance(bonus, str)})
+            pokemon = [bonus for bonus in bonuses if isinstance(bonus, dict)]
+            event_details["details"]["bonuses"] = texts + pokemon
 
         return event_details
 
