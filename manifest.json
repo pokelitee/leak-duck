@@ -6,9 +6,9 @@
             "updated_at": "2026-10-13T14:56:12Z"
         },
         "archives/archive_2026.json": {
-            "sha256": "52074f3f58cfe69de1d3a87f5ea6fec97c4010c253ece2cbc1a7d920d0bfa3db",
-            "size": 1343224,
-            "updated_at": "2026-12-01T19:25:34Z"
+            "sha256": "d29c05a4db8ed6d81d7f3cbf75fab92a8735849564a1f55c816a9bba9e0b5e56",
+            "size": 1361806,
+            "updated_at": "2026-12-02T16:10:55Z"
         },
         "egg_pool.json": {
             "sha256": "b870ee32aa052111e19efb1fd4a81e3a6cf17ea333dda869a0b8ce157a5d227e",
@@ -16,19 +16,19 @@
             "updated_at": "2026-12-01T19:25:34Z"
         },
         "events.json": {
-            "sha256": "27bf272b08688a97de947feb8d2c2b0012d6750e1a47d4fd23c03ad8766bc8d2",
-            "size": 68055,
-            "updated_at": "2026-12-01T19:25:34Z"
+            "sha256": "8e1cce5b0965f2332a791168c3d2381cb573216f8432fd8a828e74d40f2020a6",
+            "size": 49368,
+            "updated_at": "2026-12-02T16:10:55Z"
         },
         "raid_bosses.json": {
-            "sha256": "5bd4d462c65b6dad89ee3a6aea89e35db2faefc24b74919aa45596f0b07e967a",
-            "size": 10423,
-            "updated_at": "2026-12-01T19:25:34Z"
+            "sha256": "f4f0a29c30cba62ef91f7cffc0fe0e638ce44097a5e3761d89ee7a749e07a646",
+            "size": 9000,
+            "updated_at": "2026-12-02T16:10:55Z"
         },
         "research_tasks.json": {
-            "sha256": "26e74a0e14f2e5098dffd17318bf888ad284235e13d7ad9107ddffa57b5c499a",
-            "size": 103479,
-            "updated_at": "2026-12-01T19:25:34Z"
+            "sha256": "7e1738376e1e2cbe6805cbb5ee4f7c03d8e97262f289a096910093d27cf0d977",
+            "size": 93576,
+            "updated_at": "2026-12-02T16:10:55Z"
         },
         "rocket_lineups.json": {
             "sha256": "8a7c6e87375a7204df8c937d7aaf3de17d9195db1cf70e627da8c3bae5e0a80d",

@@ -1,17 +1,150 @@
 {
     "1-Star Raids": [
         {
-            "name": "Staryu",
+            "name": "Alolan Diglett",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm120.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm50.fALOLA.icon.png",
             "tier": 1,
             "cp_range": {
-                "min": 613,
-                "max": 661
+                "min": 352,
+                "max": 389
             },
             "boosted_cp_range": {
-                "min": 766,
-                "max": 826
+                "min": 440,
+                "max": 486
+            },
+            "types": [
+                "Ground",
+                "Steel"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Frillish",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 668,
+                "max": 718
+            },
+            "boosted_cp_range": {
+                "min": 835,
+                "max": 898
+            },
+            "types": [
+                "Water",
+                "Ghost"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Frillish (Female)",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.fFEMALE.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 668,
+                "max": 718
+            },
+            "boosted_cp_range": {
+                "min": 835,
+                "max": 898
+            },
+            "types": [
+                "Water",
+                "Ghost"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Sandygast",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 655,
+                "max": 705
+            },
+            "boosted_cp_range": {
+                "min": 819,
+                "max": 881
+            },
+            "types": [
+                "Ghost",
+                "Ground"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Shadow Dratini",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm147.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 495,
+                "max": 574
+            },
+            "boosted_cp_range": {
+                "min": 618,
+                "max": 717
+            },
+            "types": [
+                "Dragon"
+            ],
+            "is_shadow": true
+        },
+        {
+            "name": "Shadow Cacnea",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm331.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 618,
+                "max": 709
+            },
+            "boosted_cp_range": {
+                "min": 773,
+                "max": 887
+            },
+            "types": [
+                "Grass"
+            ],
+            "is_shadow": true
+        },
+        {
+            "name": "Shadow Inkay",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm686.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 453,
+                "max": 529
+            },
+            "boosted_cp_range": {
+                "min": 567,
+                "max": 662
+            },
+            "types": [
+                "Dark",
+                "Psychic"
+            ],
+            "is_shadow": true
+        }
+    ],
+    "3-Star Raids": [
+        {
+            "name": "Pyukumuku",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 729,
+                "max": 784
+            },
+            "boosted_cp_range": {
+                "min": 912,
+                "max": 980
             },
             "types": [
                 "Water"
@@ -19,71 +152,17 @@
             "is_shadow": false
         },
         {
-            "name": "Munna",
+            "name": "Shadow Onix",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm517.icon.png",
-            "tier": 1,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm95.icon.png",
+            "tier": 3,
             "cp_range": {
-                "min": 605,
-                "max": 654
+                "min": 541,
+                "max": 629
             },
             "boosted_cp_range": {
-                "min": 757,
-                "max": 818
-            },
-            "types": [
-                "Psychic"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Gothita",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm574.icon.png",
-            "tier": 1,
-            "cp_range": {
-                "min": 500,
-                "max": 543
-            },
-            "boosted_cp_range": {
-                "min": 625,
-                "max": 679
-            },
-            "types": [
-                "Psychic"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Komala",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png",
-            "tier": 1,
-            "cp_range": {
-                "min": 1403,
-                "max": 1475
-            },
-            "boosted_cp_range": {
-                "min": 1754,
-                "max": 1844
-            },
-            "types": [
-                "Normal"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Shadow Larvitar",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm246.icon.png",
-            "tier": 1,
-            "cp_range": {
-                "min": 513,
-                "max": 594
-            },
-            "boosted_cp_range": {
-                "min": 642,
-                "max": 743
+                "min": 677,
+                "max": 787
             },
             "types": [
                 "Rock",
@@ -92,169 +171,39 @@
             "is_shadow": true
         },
         {
-            "name": "Shadow Mudkip",
+            "name": "Shadow Lapras",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm258.icon.png",
-            "tier": 1,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm131.icon.png",
+            "tier": 3,
             "cp_range": {
-                "min": 560,
-                "max": 644
+                "min": 1377,
+                "max": 1509
             },
             "boosted_cp_range": {
-                "min": 700,
-                "max": 805
+                "min": 1721,
+                "max": 1886
             },
             "types": [
-                "Water"
+                "Water",
+                "Ice"
             ],
             "is_shadow": true
         },
         {
-            "name": "Shadow Makuhita",
+            "name": "Shadow Stantler",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm296.icon.png",
-            "tier": 1,
-            "cp_range": {
-                "min": 391,
-                "max": 467
-            },
-            "boosted_cp_range": {
-                "min": 489,
-                "max": 583
-            },
-            "types": [
-                "Fighting"
-            ],
-            "is_shadow": true
-        },
-        {
-            "name": "Shadow Cranidos",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm408.icon.png",
-            "tier": 1,
-            "cp_range": {
-                "min": 922,
-                "max": 1040
-            },
-            "boosted_cp_range": {
-                "min": 1153,
-                "max": 1300
-            },
-            "types": [
-                "Rock"
-            ],
-            "is_shadow": true
-        }
-    ],
-    "3-Star Raids": [
-        {
-            "name": "Clefable",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm36.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm234.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1322,
-                "max": 1392
+                "min": 1118,
+                "max": 1236
             },
             "boosted_cp_range": {
-                "min": 1653,
-                "max": 1741
+                "min": 1398,
+                "max": 1546
             },
             "types": [
-                "Fairy"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Drampa",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
-            "tier": 3,
-            "cp_range": {
-                "min": 1588,
-                "max": 1665
-            },
-            "boosted_cp_range": {
-                "min": 1985,
-                "max": 2081
-            },
-            "types": [
-                "Normal",
-                "Dragon"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Wyrdeer",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm899.icon.png",
-            "tier": 3,
-            "cp_range": {
-                "min": 1486,
-                "max": 1561
-            },
-            "boosted_cp_range": {
-                "min": 1858,
-                "max": 1952
-            },
-            "types": [
-                "Normal",
-                "Psychic"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Shadow Poliwhirl",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm61.icon.png",
-            "tier": 3,
-            "cp_range": {
-                "min": 716,
-                "max": 811
-            },
-            "boosted_cp_range": {
-                "min": 895,
-                "max": 1013
-            },
-            "types": [
-                "Water"
-            ],
-            "is_shadow": true
-        },
-        {
-            "name": "Shadow Piloswine",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm221.icon.png",
-            "tier": 3,
-            "cp_range": {
-                "min": 1217,
-                "max": 1340
-            },
-            "boosted_cp_range": {
-                "min": 1521,
-                "max": 1675
-            },
-            "types": [
-                "Ice",
-                "Ground"
-            ],
-            "is_shadow": true
-        },
-        {
-            "name": "Shadow Prinplup",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm394.icon.png",
-            "tier": 3,
-            "cp_range": {
-                "min": 868,
-                "max": 972
-            },
-            "boosted_cp_range": {
-                "min": 1086,
-                "max": 1215
-            },
-            "types": [
-                "Water"
+                "Normal"
             ],
             "is_shadow": true
         }
@@ -333,20 +282,21 @@
             "is_shadow": false
         },
         {
-            "name": "Shadow Tornadus (Incarnate)",
+            "name": "Shadow Dialga",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm641.fINCARNATE.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm483.icon.png",
             "tier": 5,
             "cp_range": {
-                "min": 1762,
-                "max": 1911
+                "min": 2145,
+                "max": 2307
             },
             "boosted_cp_range": {
-                "min": 2203,
-                "max": 2389
+                "min": 2682,
+                "max": 2884
             },
             "types": [
-                "Flying"
+                "Steel",
+                "Dragon"
             ],
             "is_shadow": true
         }
