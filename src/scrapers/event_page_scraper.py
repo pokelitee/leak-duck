@@ -241,7 +241,9 @@ class EventPageScraper:
             # Pokémon entries: dedupe by name (dicts aren't hashable for set()).
             pokemon = {item["name"]: item for item in items if isinstance(item, dict)}
             texts = sorted({item for item in items if isinstance(item, str)})
-            event_details["details"][section_id] = texts + sorted(pokemon.values(), key=lambda p: p["name"])
+            event_details["details"][section_id] = texts + sorted(
+                pokemon.values(), key=lambda p: p["name"]
+            )
 
     def _parse_pokemon_list(
         self, element: Tag, section_id: str, event_details: dict[str, Any]
