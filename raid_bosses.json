@@ -210,74 +210,20 @@
     ],
     "5-Star Raids": [
         {
-            "name": "Deoxys (Normal)",
+            "name": "Regidrago",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
             "tier": 5,
             "cp_range": {
-                "min": 1717,
-                "max": 1806
+                "min": 1614,
+                "max": 1699
             },
             "boosted_cp_range": {
-                "min": 2146,
-                "max": 2257
+                "min": 2017,
+                "max": 2124
             },
             "types": [
-                "Psychic"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Deoxys (Defense)",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fDEFENSE.icon.png",
-            "tier": 5,
-            "cp_range": {
-                "min": 1228,
-                "max": 1299
-            },
-            "boosted_cp_range": {
-                "min": 1535,
-                "max": 1624
-            },
-            "types": [
-                "Psychic"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Deoxys (Attack)",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fATTACK.icon.png",
-            "tier": 5,
-            "cp_range": {
-                "min": 1372,
-                "max": 1474
-            },
-            "boosted_cp_range": {
-                "min": 1716,
-                "max": 1842
-            },
-            "types": [
-                "Psychic"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Deoxys (Speed)",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm386.fSPEED.icon.png",
-            "tier": 5,
-            "cp_range": {
-                "min": 1568,
-                "max": 1645
-            },
-            "boosted_cp_range": {
-                "min": 1960,
-                "max": 2056
-            },
-            "types": [
-                "Psychic"
+                "Dragon"
             ],
             "is_shadow": false
         },
@@ -303,20 +249,20 @@
     ],
     "Mega Raids": [
         {
-            "name": "Mega Metagross",
+            "name": "Mega Slowbro",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm80.fMEGA.icon.png",
             "tier": "Mega Raids",
             "cp_range": {
-                "min": 2078,
-                "max": 2166
+                "min": 1382,
+                "max": 1454
             },
             "boosted_cp_range": {
-                "min": 2598,
-                "max": 2708
+                "min": 1728,
+                "max": 1817
             },
             "types": [
-                "Steel",
+                "Water",
                 "Psychic"
             ],
             "is_shadow": false
