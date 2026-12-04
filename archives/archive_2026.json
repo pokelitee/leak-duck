@@ -15434,6 +15434,25 @@
             "start_time": "2026-11-26T18:00:00",
             "end_time": "2026-11-26T19:00:00",
             "description": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.\nNovember 26: The featured Pokémon is Noibat and the special bonus is 2× Catch Candy."
+        },
+        {
+            "title": "Wimpod Spotlight Hour",
+            "article_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+            "category": "Pokémon Spotlight Hour",
+            "details": {
+                "spawns": [
+                    {
+                        "name": "Wimpod",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-03T18:00:00",
+            "end_time": "2026-12-03T19:00:00",
+            "description": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.\nDecember 3: The featured Pokémon is Wimpod and the special bonus is 2× Transfer Candy."
         }
     ],
     "Raid Hour": [
@@ -15931,6 +15950,17 @@
             "start_time": "2026-11-25T18:00:00",
             "end_time": "2026-11-25T19:00:00",
             "description": "A Raid Hour featuring Deoxys (Normal, Defense, Attack, and Speed Formes) is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
+        },
+        {
+            "title": "Regidrago Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20261202/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-02T18:00:00",
+            "end_time": "2026-12-02T19:00:00",
+            "description": "A Raid Hour featuring Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
         }
     ],
     "Raid Day": [
