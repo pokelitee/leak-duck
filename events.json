@@ -80,6 +80,11 @@
                         "shiny_available": false
                     },
                     {
+                        "name": "Cherubi",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm420.icon.png",
+                        "shiny_available": false
+                    },
+                    {
                         "name": "Hoppip",
                         "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_187_00.png",
                         "shiny_available": false
