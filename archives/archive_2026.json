@@ -17080,6 +17080,44 @@
             "start_time": "2026-11-21T11:00:00",
             "end_time": "2026-11-21T14:00:00",
             "description": "Eternamax Eternatus returns during Dynamax Trails, taking over the majority of Power Spots on November 21, 2026, from 11 am to 2 pm local time."
+        },
+        {
+            "title": "Gigantamax Inteleon Max Battle Day",
+            "article_url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-05-gigantamax-inteleon-max-battle-day-2026/gigantamax-inteleon-max-battle-day.jpg",
+            "category": "Max Battles",
+            "details": {
+                "bonuses": [
+                    "1/4 Adventuring distance to receive Max Particles**",
+                    "2× Max Particles from exploring*",
+                    "2× XP from Max Battles",
+                    "8× Max Particles from Power Spots",
+                    "Additional Power Spots will be active",
+                    "All Power Spots will host Gigantamax Battles",
+                    "From December 4 at 4:00 p.m. to December 5 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
+                    "Max Particle collection limit increased to 1,600",
+                    "Power Spots will refresh more frequently",
+                    "Up to three Special Trades for the day"
+                ],
+                "features": [
+                    {
+                        "name": "Gigantamax Inteleon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/poke_capture_0818_000_mf_g_00000000_f_n.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Gigantamax Inteleon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm818.fGIGANTAMAX.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-05T14:00:00",
+            "end_time": "2026-12-05T17:00:00",
+            "description": "The Gigantamax Inteleon Max Battle Day event will take place on December 5, 2026 from 2 pm to 5 pm local time."
         }
     ],
     "Research": [
