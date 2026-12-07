@@ -1,55 +1,4 @@
 {
-    "Max Battles": [
-        {
-            "title": "Gigantamax Inteleon Max Battle Day",
-            "article_url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-05-gigantamax-inteleon-max-battle-day-2026/gigantamax-inteleon-max-battle-day.jpg",
-            "category": "Max Battles",
-            "details": {
-                "bonuses": [
-                    "1/4 Adventuring distance to receive Max Particles**",
-                    "2× Max Particles from exploring*",
-                    "2× XP from Max Battles",
-                    "8× Max Particles from Power Spots",
-                    "Additional Power Spots will be active",
-                    "All Power Spots will host Gigantamax Battles",
-                    "From December 4 at 4:00 p.m. to December 5 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
-                    "Max Particle collection limit increased to 1,600",
-                    "Power Spots will refresh more frequently",
-                    "Up to three Special Trades for the day"
-                ],
-                "features": [
-                    {
-                        "name": "Gigantamax Inteleon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/poke_capture_0818_000_mf_g_00000000_f_n.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Gigantamax Inteleon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm818.fGIGANTAMAX.s.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-05T14:00:00",
-            "end_time": "2026-12-05T17:00:00",
-            "description": "The Gigantamax Inteleon Max Battle Day event will take place on December 5, 2026 from 2 pm to 5 pm local time."
-        },
-        {
-            "title": "Max Battle Day",
-            "article_url": "https://leekduck.com/events/max-battle-day-january-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-            "category": "Max Battles",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-23T14:00:00",
-            "end_time": "2027-01-23T17:00:00",
-            "description": "The Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm. Stay tuned for more details."
-        }
-    ],
     "Event": [
         {
             "title": "Tropical Paradise",
@@ -210,8 +159,28 @@
                         "shiny_available": true
                     },
                     {
+                        "name": "Bagon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
+                        "shiny_available": true
+                    },
+                    {
                         "name": "Charmander",
                         "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_004_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Cottonee",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_546_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Flamigo",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Flygon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_330_00.png",
                         "shiny_available": true
                     },
                     {
@@ -225,8 +194,28 @@
                         "shiny_available": true
                     },
                     {
+                        "name": "Grumpig",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_326_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mudkip",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_258_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Porygon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_137_00.png",
+                        "shiny_available": true
+                    },
+                    {
                         "name": "Starly",
                         "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Wimpod",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
                         "shiny_available": true
                     }
                 ],
@@ -535,13 +524,177 @@
         {
             "title": "New Year's 2027",
             "article_url": "https://leekduck.com/events/new-years-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
             "category": "Event",
-            "details": {},
+            "details": {
+                "bonuses": [
+                    "Increased chance to encounter Shiny Abra",
+                    "Shiny Aipom",
+                    "and Shiny Popplio from Field Research and Timed Research"
+                ],
+                "eggs": [
+                    {
+                        "name": "Azurill",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_298_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Bonsly",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_438_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Budew",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_406_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Chingling",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Cleffa",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_173_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Elekid",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_239_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Happiny",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_440_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Igglybuff",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_174_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Magby",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_240_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mantyke",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_458_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Munchlax",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_446_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Pichu",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Riolu",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_447_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Smoochum",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_238_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Togepi",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_175_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Toxel",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm848.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Tyrogue",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Wynaut",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_360_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "raids": [
+                    {
+                        "name": "New Years Hat Hoothoot",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm163.cJAN_2022_NOEVOLVE.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Party Top Hat Pikachu",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.cJAN_2023_NOEVOLVE.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Ribbon Jigglypuff",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm39.cJAN_2024.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "research": [
+                    {
+                        "name": "Abra",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Aipom",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Galarian Mr. Mime",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_122_31.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Gardevoir",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_282_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mamoswine",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_473_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Popplio",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Abra",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Aipom",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Popplio",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
             "is_local_time": true,
             "start_time": "2026-12-29T10:00:00",
             "end_time": "2027-01-04T20:00:00",
-            "description": "The New Year’s 2027 event will take place from December 29 to January 4, 2027. Stay tuned for more details."
+            "description": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event! Choose a branching Timed Research path, battle costumed Pokémon in one-star raids, hatch baby Pokémon from 2 km Eggs, and enjoy a higher guaranteed Lucky trade limit.\nThe event runs from December 29, 2026 at 10 am to January 4, 2027 at 8 pm local time."
         },
         {
             "title": "Minior Showers: Eta Aquariids 2027",
@@ -2170,6 +2323,19 @@
             "start_time": "2026-09-25T10:00:00",
             "end_time": "2027-01-15T20:00:00",
             "description": "Celebrate the adidas × Pokémon collection with Timed Research at participating adidas and retail stores worldwide!\nResearch is available starting September 25, 2026, at 10:00 a.m. local time, through January 15, 2027, at 8:00 p.m. local time."
+        }
+    ],
+    "Max Battles": [
+        {
+            "title": "Max Battle Day",
+            "article_url": "https://leekduck.com/events/max-battle-day-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+            "category": "Max Battles",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-23T14:00:00",
+            "end_time": "2027-01-23T17:00:00",
+            "description": "The Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm. Stay tuned for more details."
         }
     ],
     "Pokémon GO Tour": [
