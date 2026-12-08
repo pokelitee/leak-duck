@@ -13274,6 +13274,145 @@
             "start_time": "2026-11-24T10:00:00",
             "end_time": "2026-11-30T20:00:00",
             "description": "Celebrate Twilight Wishes with Espeon wearing a sun scarf, Umbreon wearing a moon scarf, and Rockruff! Enjoy increased chances to encounter Shiny Staryu and Shiny Elgyem, event-themed raids and Field Research, and rewards and bonuses from the event GO Pass.\nTwilight Wishes runs from Tuesday, November 24, at 10:00 a.m. to Monday, November 30, 2026, at 8:00 p.m. local time."
+        },
+        {
+            "title": "Tropical Paradise",
+            "article_url": "https://leekduck.com/events/tropical-paradise-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/tropical-paradise-2026.jpg",
+            "category": "Event",
+            "details": {
+                "bonuses": [
+                    "2× Raid XP",
+                    "5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once"
+                ],
+                "features": [
+                    {
+                        "name": "Mega Slowbro",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_080_51.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Pyukumuku",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm771.icon.png",
+                        "shiny_available": false
+                    }
+                ],
+                "spawns": [
+                    {
+                        "name": "Alolan Exeggutor",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_103_61.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Cherubi",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm420.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Hoppip",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_187_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Litten",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm725.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Lotad",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_270_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Popplio",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Rowlet",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm722.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Sandygast",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm769.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Shellder",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_090_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Shroomish",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_285_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Slakoth",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_287_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Slowpoke",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_079_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Snorlax",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_143_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Wingull",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_278_00.png",
+                        "shiny_available": false
+                    }
+                ],
+                "raids": [
+                    {
+                        "name": "Alolan Diglett",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_050_61.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Frillish (Female)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm592.fFEMALE.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Frillish (Male)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm592.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Mega Slowbro",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_080_51.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Pyukumuku",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm771.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Sandygast",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm769.icon.png",
+                        "shiny_available": false
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Pyukumuku",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-01T10:00:00",
+            "end_time": "2026-12-07T20:00:00",
+            "description": "Pyukumuku makes its Pokémon GO debut, and Mega Slowbro can reach the Super Max Mega Level for the first time! Enjoy event-themed wild encounters, raids, and Field Research, plus rewards and bonuses from the event GO Pass.\nTropical Paradise runs from Tuesday, December 1, at 10:00 a.m. to Monday, December 7, 2026, at 8:00 p.m. local time."
         }
     ],
     "PokéStop Showcase": [
@@ -14037,6 +14176,17 @@
             "start_time": "2026-11-30T06:00:00",
             "end_time": "2026-11-30T21:00:00",
             "description": "Dynamax Cryogonal may appear in Max Battles from November 30, 2026 through December 6, 2026.\nThese Dynamax Pokémon may appear in Max Battles throughout this season. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn November 30, 2026, the featured Dynamax Pokémon is Cryogonal.\n- Cryogonal"
+        },
+        {
+            "title": "Dynamax Deino during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2026-12-07/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-07T06:00:00",
+            "end_time": "2026-12-07T21:00:00",
+            "description": "Dynamax Deino may appear in Max Battles from December 7, 2026 through December 13, 2026.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 7, 2026, the featured Dynamax Pokémon is Deino.\n- Deino"
         }
     ],
     "GO Pass": [
