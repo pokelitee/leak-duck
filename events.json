@@ -1,882 +1,4 @@
 {
-    "Event": [
-        {
-            "title": "Tropical Paradise",
-            "article_url": "https://leekduck.com/events/tropical-paradise-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/tropical-paradise-2026.jpg",
-            "category": "Event",
-            "details": {
-                "bonuses": [
-                    "2× Raid XP",
-                    "5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once"
-                ],
-                "features": [
-                    {
-                        "name": "Mega Slowbro",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_080_51.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Pyukumuku",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm771.icon.png",
-                        "shiny_available": false
-                    }
-                ],
-                "spawns": [
-                    {
-                        "name": "Alolan Exeggutor",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_103_61.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Cherubi",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm420.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Hoppip",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_187_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Litten",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm725.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Lotad",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_270_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Popplio",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Rowlet",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm722.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Sandygast",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm769.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Shellder",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_090_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Shroomish",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_285_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Slakoth",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_287_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Slowpoke",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_079_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Snorlax",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_143_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Wingull",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_278_00.png",
-                        "shiny_available": false
-                    }
-                ],
-                "raids": [
-                    {
-                        "name": "Alolan Diglett",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_050_61.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Frillish (Female)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm592.fFEMALE.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Frillish (Male)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm592.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Mega Slowbro",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_080_51.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Pyukumuku",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm771.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Sandygast",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm769.icon.png",
-                        "shiny_available": false
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Pyukumuku",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.s.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-01T10:00:00",
-            "end_time": "2026-12-07T20:00:00",
-            "description": "Pyukumuku makes its Pokémon GO debut, and Mega Slowbro can reach the Super Max Mega Level for the first time! Enjoy event-themed wild encounters, raids, and Field Research, plus rewards and bonuses from the event GO Pass.\nTropical Paradise runs from Tuesday, December 1, at 10:00 a.m. to Monday, December 7, 2026, at 8:00 p.m. local time."
-        },
-        {
-            "title": "Pokémon Champions Celebration Event 2026",
-            "article_url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-08-pokemon-champions-celebration-event-2026/pokemon-champions-celebration-event-2026.jpg",
-            "category": "Event",
-            "details": {
-                "bonuses": [
-                    "2× Candy for catching Pokémon*",
-                    "3,000 additional XP from completing Raid Battles",
-                    "7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME",
-                    "GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs",
-                    "Increased chance to encounter Kecleon at PokéStops"
-                ],
-                "spawns": [
-                    {
-                        "name": "Absol",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_359_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Bagon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Charmander",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_004_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Cottonee",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_546_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Flamigo",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Flygon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_330_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Gible",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Grookey",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Grumpig",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_326_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mudkip",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_258_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Porygon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_137_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Starly",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Wimpod",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "raids": [
-                    {
-                        "name": "Bagon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Cobalion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Frigibax",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Garchomp",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_445_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Heatran",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Latias",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Latios",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Litten",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Raichu",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Regidrago",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Regieleki",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Rillaboom",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Terrakion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Virizion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-08T10:00:00",
-            "end_time": "2026-12-14T20:00:00",
-            "description": "Celebrate Pokémon Champions in Pokémon GO with the Pokémon Champions Celebration Event! Look for event-themed wild encounters, raids featuring Pokémon with a Special Background, an event GO Pass, and gifts for sending Pokémon from Pokémon HOME to visit Pokémon Champions."
-        },
-        {
-            "title": "Minior Showers: Geminids 2026",
-            "article_url": "https://leekduck.com/events/minior-showers-geminids-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
-            "category": "Event",
-            "details": {
-                "bonuses": [
-                    "Increased Stardust for catching Minior",
-                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
-                ],
-                "features": [
-                    {
-                        "name": "Minior (Blue Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Green Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_010_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Indigo Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_012_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Orange Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_008_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Red Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Violet Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_013_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Yellow Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_009_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    }
-                ],
-                "spawns": [
-                    {
-                        "name": "Minior (Meteor Form)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-11T17:00:00",
-            "end_time": "2026-12-16T23:59:00",
-            "description": "Explore by starlight during the Geminids meteor shower for a chance to encounter Minior in Pokémon GO!\nThis Minior Shower runs from December 11, 2026 at 5:00 p.m. to December 16, 2026 at 11:59 p.m. local time."
-        },
-        {
-            "title": "Chingling Hatch Day",
-            "article_url": "https://leekduck.com/events/chingling-hatch-day-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
-            "category": "Event",
-            "details": {
-                "bonuses": [
-                    "1/2 Egg Hatch Distance*",
-                    "1/4 Egg Hatch Distance*",
-                    "2× Candy from hatching Eggs*",
-                    "Increased chance of hatching Shiny Chingling",
-                    "Increased chance of receiving 2 km Eggs from spinning PokéStops"
-                ],
-                "features": [
-                    {
-                        "name": "Chingling",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Chimecho",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_358_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Chingling",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-26T11:00:00",
-            "end_time": "2026-12-26T17:00:00",
-            "description": "Chingling Hatch Day features more Chingling hatching from 2 km Eggs and an increased chance of hatching Shiny Chingling!\nThe Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time."
-        },
-        {
-            "title": "Winter Holiday 2026",
-            "article_url": "https://leekduck.com/events/winter-holiday-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
-            "category": "Event",
-            "details": {
-                "bonuses": [
-                    "1.5× XP from Raid Battles",
-                    "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event",
-                    "GO Pass Deluxe: 2× Stardust from opening Gifts",
-                    "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs"
-                ],
-                "features": [
-                    {
-                        "name": "Mega Glalie",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Winter Attire Clodsire",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Winter Attire Paldean Wooper",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Winter Attire Tangela",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Winter Attire Tangrowth",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png",
-                        "shiny_available": false
-                    }
-                ],
-                "spawns": [
-                    {
-                        "name": "Cryogonal",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_615_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Holiday Delibird",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm225.fWINTER_2020.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Vanillite",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_582_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Winter Attire Paldean Wooper",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Winter Attire Tangela",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png",
-                        "shiny_available": false
-                    }
-                ],
-                "raids": [
-                    {
-                        "name": "Holiday Attire Dedenne",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm702.cWINTER_2024.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Holiday Wooloo",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm831.cHOLIDAY_2024.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Rolycoly",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm837.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Winter Attire Charjabug",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm737.fWINTER_2025.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Winter Attire Clodsire",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Winter Attire Sudowoodo",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm185.fWINTER_2025.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Winter Attire Tangrowth",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png",
-                        "shiny_available": false
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Carkol",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm838.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Coalossal",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm839.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Rolycoly",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.s.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-22T10:00:00",
-            "end_time": "2026-12-28T20:00:00",
-            "description": "Celebrate Winter Holiday with Tangela, Tangrowth, Paldean Wooper, and Clodsire wearing holiday attire! Shiny Rolycoly debuts, Mega Glalie can reach Super Max Level, and an event GO Pass offers rewards and milestone bonuses.\nThe event runs from December 22, 2026 at 10 am to December 28, 2026 at 8 pm local time."
-        },
-        {
-            "title": "New Year's 2027",
-            "article_url": "https://leekduck.com/events/new-years-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
-            "category": "Event",
-            "details": {
-                "bonuses": [
-                    "Increased chance to encounter Shiny Abra",
-                    "Shiny Aipom",
-                    "and Shiny Popplio from Field Research and Timed Research"
-                ],
-                "eggs": [
-                    {
-                        "name": "Azurill",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_298_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Bonsly",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_438_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Budew",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_406_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Chingling",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Cleffa",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_173_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Elekid",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_239_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Happiny",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_440_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Igglybuff",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_174_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Magby",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_240_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mantyke",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_458_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Munchlax",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_446_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Pichu",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Riolu",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_447_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Smoochum",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_238_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Togepi",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_175_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Toxel",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm848.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Tyrogue",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Wynaut",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_360_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "raids": [
-                    {
-                        "name": "New Years Hat Hoothoot",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm163.cJAN_2022_NOEVOLVE.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Party Top Hat Pikachu",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.cJAN_2023_NOEVOLVE.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Ribbon Jigglypuff",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm39.cJAN_2024.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "research": [
-                    {
-                        "name": "Abra",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Aipom",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Galarian Mr. Mime",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_122_31.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Gardevoir",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_282_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mamoswine",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_473_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Popplio",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Abra",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Aipom",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Popplio",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.s.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-29T10:00:00",
-            "end_time": "2027-01-04T20:00:00",
-            "description": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event! Choose a branching Timed Research path, battle costumed Pokémon in one-star raids, hatch baby Pokémon from 2 km Eggs, and enjoy a higher guaranteed Lucky trade limit.\nThe event runs from December 29, 2026 at 10 am to January 4, 2027 at 8 pm local time."
-        },
-        {
-            "title": "Minior Showers: Eta Aquariids 2027",
-            "article_url": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
-            "category": "Event",
-            "details": {
-                "bonuses": [
-                    "Increased Stardust for catching Minior",
-                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
-                ],
-                "features": [
-                    {
-                        "name": "Minior (Blue Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Green Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_010_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Indigo Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_012_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Orange Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_008_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Red Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Violet Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_013_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Yellow Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_009_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    }
-                ],
-                "spawns": [
-                    {
-                        "name": "Minior (Meteor Form)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-05-03T17:00:00",
-            "end_time": "2027-05-08T23:59:00",
-            "description": "Explore by starlight during the Eta Aquariids meteor shower for a chance to encounter Minior in Pokémon GO!\nThis Minior Shower runs from May 3, 2027 at 5:00 p.m. to May 8, 2027 at 11:59 p.m. local time."
-        },
-        {
-            "title": "Minior Showers: Southern Delta Aquariids 2027",
-            "article_url": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
-            "category": "Event",
-            "details": {
-                "bonuses": [
-                    "Increased Stardust for catching Minior",
-                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
-                ],
-                "features": [
-                    {
-                        "name": "Minior (Blue Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Green Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_010_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Indigo Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_012_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Orange Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_008_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Red Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Violet Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_013_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Yellow Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_009_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    }
-                ],
-                "spawns": [
-                    {
-                        "name": "Minior (Meteor Form)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-07-28T17:00:00",
-            "end_time": "2027-08-02T23:59:00",
-            "description": "Explore by starlight during the Southern Delta Aquariids meteor shower for a chance to encounter Minior in Pokémon GO!\nThis Minior Shower runs from July 28, 2027 at 5:00 p.m. to August 2, 2027 at 11:59 p.m. local time."
-        },
-        {
-            "title": "Minior Showers: Perseids 2027",
-            "article_url": "https://leekduck.com/events/minior-showers-perseids-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
-            "category": "Event",
-            "details": {
-                "bonuses": [
-                    "Increased Stardust for catching Minior",
-                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
-                ],
-                "features": [
-                    {
-                        "name": "Minior (Blue Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Green Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_010_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Indigo Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_012_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Orange Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_008_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Red Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Violet Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_013_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Yellow Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_009_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    }
-                ],
-                "spawns": [
-                    {
-                        "name": "Minior (Meteor Form)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-08-10T17:00:00",
-            "end_time": "2027-08-15T23:59:00",
-            "description": "Explore by starlight during the Perseids meteor shower for a chance to encounter Minior in Pokémon GO!\nThis Minior Shower runs from August 10, 2027 at 5:00 p.m. to August 15, 2027 at 11:59 p.m. local time."
-        }
-    ],
     "Max Mondays": [
         {
             "title": "Dynamax Deino during Max Monday",
@@ -2120,6 +1242,745 @@
             "start_time": "2027-02-06T14:00:00",
             "end_time": "2027-02-06T17:00:00",
             "description": "The February Community Day event will take place on February 6, 2027 from 2 pm to 5 pm. Stay tuned for more details."
+        }
+    ],
+    "Event": [
+        {
+            "title": "Pokémon Champions Celebration Event 2026",
+            "article_url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-08-pokemon-champions-celebration-event-2026/pokemon-champions-celebration-event-2026.jpg",
+            "category": "Event",
+            "details": {
+                "bonuses": [
+                    "2× Candy for catching Pokémon*",
+                    "3,000 additional XP from completing Raid Battles",
+                    "7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME",
+                    "GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs",
+                    "Increased chance to encounter Kecleon at PokéStops"
+                ],
+                "spawns": [
+                    {
+                        "name": "Absol",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_359_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Bagon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Charmander",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_004_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Cottonee",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_546_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Flamigo",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Flygon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_330_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Gible",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Grookey",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Grumpig",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_326_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mudkip",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_258_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Porygon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_137_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Starly",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Wimpod",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "raids": [
+                    {
+                        "name": "Bagon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Cobalion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Frigibax",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Garchomp",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_445_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Heatran",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Latias",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Latios",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Litten",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Raichu",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Regidrago",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Regieleki",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Rillaboom",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Terrakion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Virizion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-08T10:00:00",
+            "end_time": "2026-12-14T20:00:00",
+            "description": "Celebrate Pokémon Champions in Pokémon GO with the Pokémon Champions Celebration Event! Look for event-themed wild encounters, raids featuring Pokémon with a Special Background, an event GO Pass, and gifts for sending Pokémon from Pokémon HOME to visit Pokémon Champions."
+        },
+        {
+            "title": "Minior Showers: Geminids 2026",
+            "article_url": "https://leekduck.com/events/minior-showers-geminids-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+            "category": "Event",
+            "details": {
+                "bonuses": [
+                    "Increased Stardust for catching Minior",
+                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
+                ],
+                "features": [
+                    {
+                        "name": "Minior (Blue Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Green Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_010_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Indigo Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_012_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Orange Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_008_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Red Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Violet Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_013_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Yellow Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_009_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    }
+                ],
+                "spawns": [
+                    {
+                        "name": "Minior (Meteor Form)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-11T17:00:00",
+            "end_time": "2026-12-16T23:59:00",
+            "description": "Explore by starlight during the Geminids meteor shower for a chance to encounter Minior in Pokémon GO!\nThis Minior Shower runs from December 11, 2026 at 5:00 p.m. to December 16, 2026 at 11:59 p.m. local time."
+        },
+        {
+            "title": "Chingling Hatch Day",
+            "article_url": "https://leekduck.com/events/chingling-hatch-day-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
+            "category": "Event",
+            "details": {
+                "bonuses": [
+                    "1/2 Egg Hatch Distance*",
+                    "1/4 Egg Hatch Distance*",
+                    "2× Candy from hatching Eggs*",
+                    "Increased chance of hatching Shiny Chingling",
+                    "Increased chance of receiving 2 km Eggs from spinning PokéStops"
+                ],
+                "features": [
+                    {
+                        "name": "Chingling",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Chimecho",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_358_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Chingling",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-26T11:00:00",
+            "end_time": "2026-12-26T17:00:00",
+            "description": "Chingling Hatch Day features more Chingling hatching from 2 km Eggs and an increased chance of hatching Shiny Chingling!\nThe Chingling Hatch Day event will take place on December 26, 2026 from 11 am to 5 pm local time."
+        },
+        {
+            "title": "Winter Holiday 2026",
+            "article_url": "https://leekduck.com/events/winter-holiday-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
+            "category": "Event",
+            "details": {
+                "bonuses": [
+                    "1.5× XP from Raid Battles",
+                    "1/2 Egg Hatch Distance when Eggs are placed in an Incubator during the event",
+                    "GO Pass Deluxe: 2× Stardust from opening Gifts",
+                    "GO Pass Deluxe: One additional free Raid Pass per day from spinning Gym Photo Discs"
+                ],
+                "features": [
+                    {
+                        "name": "Mega Glalie",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Winter Attire Clodsire",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Winter Attire Paldean Wooper",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Winter Attire Tangela",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Winter Attire Tangrowth",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png",
+                        "shiny_available": false
+                    }
+                ],
+                "spawns": [
+                    {
+                        "name": "Cryogonal",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_615_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Holiday Delibird",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm225.fWINTER_2020.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Vanillite",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_582_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Winter Attire Paldean Wooper",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Winter Attire Tangela",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png",
+                        "shiny_available": false
+                    }
+                ],
+                "raids": [
+                    {
+                        "name": "Holiday Attire Dedenne",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm702.cWINTER_2024.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Holiday Wooloo",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm831.cHOLIDAY_2024.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Rolycoly",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm837.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Winter Attire Charjabug",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm737.fWINTER_2025.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Winter Attire Clodsire",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Winter Attire Sudowoodo",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm185.fWINTER_2025.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Winter Attire Tangrowth",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png",
+                        "shiny_available": false
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Carkol",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm838.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Coalossal",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm839.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Rolycoly",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-22T10:00:00",
+            "end_time": "2026-12-28T20:00:00",
+            "description": "Celebrate Winter Holiday with Tangela, Tangrowth, Paldean Wooper, and Clodsire wearing holiday attire! Shiny Rolycoly debuts, Mega Glalie can reach Super Max Level, and an event GO Pass offers rewards and milestone bonuses.\nThe event runs from December 22, 2026 at 10 am to December 28, 2026 at 8 pm local time."
+        },
+        {
+            "title": "New Year's 2027",
+            "article_url": "https://leekduck.com/events/new-years-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
+            "category": "Event",
+            "details": {
+                "bonuses": [
+                    "Increased chance to encounter Shiny Abra",
+                    "Shiny Aipom",
+                    "and Shiny Popplio from Field Research and Timed Research"
+                ],
+                "eggs": [
+                    {
+                        "name": "Azurill",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_298_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Bonsly",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_438_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Budew",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_406_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Chingling",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_433_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Cleffa",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_173_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Elekid",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_239_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Happiny",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_440_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Igglybuff",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_174_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Magby",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_240_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mantyke",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_458_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Munchlax",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_446_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Pichu",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_172_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Riolu",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_447_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Smoochum",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_238_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Togepi",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_175_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Toxel",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm848.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Tyrogue",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Wynaut",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_360_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "raids": [
+                    {
+                        "name": "New Years Hat Hoothoot",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm163.cJAN_2022_NOEVOLVE.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Party Top Hat Pikachu",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.cJAN_2023_NOEVOLVE.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Ribbon Jigglypuff",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm39.cJAN_2024.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "research": [
+                    {
+                        "name": "Abra",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Aipom",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Galarian Mr. Mime",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_122_31.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Gardevoir",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_282_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mamoswine",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_473_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Popplio",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Abra",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Aipom",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Popplio",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-29T10:00:00",
+            "end_time": "2027-01-04T20:00:00",
+            "description": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event! Choose a branching Timed Research path, battle costumed Pokémon in one-star raids, hatch baby Pokémon from 2 km Eggs, and enjoy a higher guaranteed Lucky trade limit.\nThe event runs from December 29, 2026 at 10 am to January 4, 2027 at 8 pm local time."
+        },
+        {
+            "title": "Minior Showers: Eta Aquariids 2027",
+            "article_url": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+            "category": "Event",
+            "details": {
+                "bonuses": [
+                    "Increased Stardust for catching Minior",
+                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
+                ],
+                "features": [
+                    {
+                        "name": "Minior (Blue Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Green Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_010_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Indigo Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_012_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Orange Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_008_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Red Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Violet Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_013_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Yellow Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_009_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    }
+                ],
+                "spawns": [
+                    {
+                        "name": "Minior (Meteor Form)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-05-03T17:00:00",
+            "end_time": "2027-05-08T23:59:00",
+            "description": "Explore by starlight during the Eta Aquariids meteor shower for a chance to encounter Minior in Pokémon GO!\nThis Minior Shower runs from May 3, 2027 at 5:00 p.m. to May 8, 2027 at 11:59 p.m. local time."
+        },
+        {
+            "title": "Minior Showers: Southern Delta Aquariids 2027",
+            "article_url": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+            "category": "Event",
+            "details": {
+                "bonuses": [
+                    "Increased Stardust for catching Minior",
+                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
+                ],
+                "features": [
+                    {
+                        "name": "Minior (Blue Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Green Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_010_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Indigo Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_012_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Orange Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_008_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Red Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Violet Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_013_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Yellow Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_009_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    }
+                ],
+                "spawns": [
+                    {
+                        "name": "Minior (Meteor Form)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-07-28T17:00:00",
+            "end_time": "2027-08-02T23:59:00",
+            "description": "Explore by starlight during the Southern Delta Aquariids meteor shower for a chance to encounter Minior in Pokémon GO!\nThis Minior Shower runs from July 28, 2027 at 5:00 p.m. to August 2, 2027 at 11:59 p.m. local time."
+        },
+        {
+            "title": "Minior Showers: Perseids 2027",
+            "article_url": "https://leekduck.com/events/minior-showers-perseids-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+            "category": "Event",
+            "details": {
+                "bonuses": [
+                    "Increased Stardust for catching Minior",
+                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
+                ],
+                "features": [
+                    {
+                        "name": "Minior (Blue Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Green Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_010_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Indigo Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_012_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Orange Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_008_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Red Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Violet Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_013_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Yellow Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_009_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    }
+                ],
+                "spawns": [
+                    {
+                        "name": "Minior (Meteor Form)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-08-10T17:00:00",
+            "end_time": "2027-08-15T23:59:00",
+            "description": "Explore by starlight during the Perseids meteor shower for a chance to encounter Minior in Pokémon GO!\nThis Minior Shower runs from August 10, 2027 at 5:00 p.m. to August 15, 2027 at 11:59 p.m. local time."
         }
     ],
     "Raid Day": [

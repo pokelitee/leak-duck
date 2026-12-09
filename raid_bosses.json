@@ -1,78 +1,57 @@
 {
     "1-Star Raids": [
         {
-            "name": "Alolan Diglett",
+            "name": "Bagon",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm50.fALOLA.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm371.icon.png",
             "tier": 1,
             "cp_range": {
-                "min": 352,
-                "max": 389
+                "min": 612,
+                "max": 660
             },
             "boosted_cp_range": {
-                "min": 440,
-                "max": 486
+                "min": 765,
+                "max": 826
             },
             "types": [
-                "Ground",
-                "Steel"
+                "Dragon"
             ],
             "is_shadow": false
         },
         {
-            "name": "Frillish",
+            "name": "Litten",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
             "tier": 1,
             "cp_range": {
-                "min": 668,
-                "max": 718
+                "min": 545,
+                "max": 591
             },
             "boosted_cp_range": {
-                "min": 835,
-                "max": 898
+                "min": 682,
+                "max": 739
             },
             "types": [
-                "Water",
-                "Ghost"
+                "Fire"
             ],
             "is_shadow": false
         },
         {
-            "name": "Frillish (Female)",
+            "name": "Frigibax",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.fFEMALE.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
             "tier": 1,
             "cp_range": {
-                "min": 668,
-                "max": 718
+                "min": 662,
+                "max": 712
             },
             "boosted_cp_range": {
-                "min": 835,
-                "max": 898
+                "min": 827,
+                "max": 891
             },
             "types": [
-                "Water",
-                "Ghost"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Sandygast",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
-            "tier": 1,
-            "cp_range": {
-                "min": 655,
-                "max": 705
-            },
-            "boosted_cp_range": {
-                "min": 819,
-                "max": 881
-            },
-            "types": [
-                "Ghost",
-                "Ground"
+                "Dragon",
+                "Ice"
             ],
             "is_shadow": false
         },
@@ -134,20 +113,57 @@
     ],
     "3-Star Raids": [
         {
-            "name": "Pyukumuku",
+            "name": "Raichu",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 729,
-                "max": 784
+                "min": 1180,
+                "max": 1247
             },
             "boosted_cp_range": {
-                "min": 912,
-                "max": 980
+                "min": 1476,
+                "max": 1558
             },
             "types": [
-                "Water"
+                "Electric"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Garchomp",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm445.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 2174,
+                "max": 2264
+            },
+            "boosted_cp_range": {
+                "min": 2718,
+                "max": 2830
+            },
+            "types": [
+                "Dragon",
+                "Ground"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Rillaboom",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 1817,
+                "max": 1899
+            },
+            "boosted_cp_range": {
+                "min": 2272,
+                "max": 2374
+            },
+            "types": [
+                "Grass"
             ],
             "is_shadow": false
         },

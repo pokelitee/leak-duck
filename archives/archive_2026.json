@@ -2999,6 +2999,63 @@
             "start_time": "2026-11-25T06:00:00",
             "end_time": "2026-12-01T22:00:00",
             "description": "Mega Metagross will be in Mega Raids from November 25, 2026 at 6 am to December 1, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Mega Slowbro in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Slowbro",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_51.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Mega Slowbro",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_51_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Slowbro",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-02T06:00:00",
+            "end_time": "2026-12-08T22:00:00",
+            "description": "Mega Slowbro will be in Mega Raids from December 2, 2026 at 6 am to December 8, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Regidrago in 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/regidrago.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Regidrago",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Regidrago",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-02T06:00:00",
+            "end_time": "2026-12-08T22:00:00",
+            "description": "Regidrago will be in five-star raid battles from December 2, 2026 to December 8, 2026.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Regidrago from 6:00 p.m. to 7:00 p.m. local time on December 2."
         }
     ],
     "Community Day": [
