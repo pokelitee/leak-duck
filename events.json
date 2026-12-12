@@ -1,644 +1,4 @@
 {
-    "Max Mondays": [
-        {
-            "title": "Dynamax Deino during Max Monday",
-            "article_url": "https://leekduck.com/events/max-mondays-2026-12-07/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-            "category": "Max Mondays",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-07T06:00:00",
-            "end_time": "2026-12-07T21:00:00",
-            "description": "Dynamax Deino may appear in Max Battles from December 7, 2026 through December 13, 2026.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 7, 2026, the featured Dynamax Pokémon is Deino.\n- Deino"
-        },
-        {
-            "title": "Dynamax Eevee during Max Monday",
-            "article_url": "https://leekduck.com/events/max-mondays-2026-12-14/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-            "category": "Max Mondays",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-14T06:00:00",
-            "end_time": "2026-12-14T21:00:00",
-            "description": "Dynamax Eevee may appear in Max Battles from December 14, 2026 through December 20, 2026.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 14, 2026, the featured Dynamax Pokémon is Eevee.\n- Eevee"
-        },
-        {
-            "title": "Dynamax Alolan Sandshrew during Max Monday",
-            "article_url": "https://leekduck.com/events/max-mondays-2026-12-21/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-            "category": "Max Mondays",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-21T06:00:00",
-            "end_time": "2026-12-21T21:00:00",
-            "description": "Dynamax Alolan Sandshrew may appear in Max Battles from December 21, 2026 through December 27, 2026.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 21, 2026, the featured Dynamax Pokémon is Alolan Sandshrew.\n- Alolan Sandshrew"
-        },
-        {
-            "title": "Dynamax Magikarp during Max Monday",
-            "article_url": "https://leekduck.com/events/max-mondays-2026-12-28/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-            "category": "Max Mondays",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-28T06:00:00",
-            "end_time": "2026-12-28T21:00:00",
-            "description": "Dynamax Magikarp may appear in Max Battles from December 28, 2026 through January 3, 2027.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 28, 2026, the featured Dynamax Pokémon is Magikarp.\n- Magikarp"
-        }
-    ],
-    "GO Battle League": [
-        {
-            "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1796158800,
-            "end_time": 1796763600,
-            "description": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from December 1, 2026, at 1:00 p.m. to December 8, 2026, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- No CP limit.\n- Mega-Evolved Pokémon are allowed."
-        },
-        {
-            "title": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1796763600,
-            "end_time": 1797368400,
-            "description": "The Great League: Mega Edition and Mountain Cup: Great League Edition will run from December 8, 2026, at 1:00 p.m. to December 15, 2026, at 1:00 p.m. PT.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only Rock-, Ground-, Ice-, and Steel-type Pokémon are eligible."
-        },
-        {
-            "title": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1797368400,
-            "end_time": 1797973200,
-            "description": "The Ultra League: Mega Edition and Holiday Cup: Great League Edition will run from December 15, 2026, at 1:00 p.m. to December 22, 2026, at 1:00 p.m. PT.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible."
-        },
-        {
-            "title": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1797973200,
-            "end_time": 1798578000,
-            "description": "The Master League: Mega Edition and Holiday Cup: Great League Edition will run from December 22, 2026, at 1:00 p.m. to December 29, 2026, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- No CP limit.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible."
-        },
-        {
-            "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1798578000,
-            "end_time": 1799182800,
-            "description": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from December 29, 2026, at 1:00 p.m. to January 5, 2027, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- No CP limit.\n- Mega-Evolved Pokémon are allowed."
-        },
-        {
-            "title": "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1799182800,
-            "end_time": 1799787600,
-            "description": "The Great League: Mega Edition and Fighting Cup: Great League Edition will run from January 5, 2027, at 1:00 p.m. to January 12, 2027, at 1:00 p.m. PT.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only Fighting-type Pokémon are eligible.\n- Flying-, Psychic-, and Ghost-type Pokémon are not eligible."
-        },
-        {
-            "title": "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1799787600,
-            "end_time": 1800392400,
-            "description": "The Ultra League: Mega Edition and Jungle Cup: Great League Edition will run from January 12, 2027, at 1:00 p.m. to January 19, 2027, at 1:00 p.m. PT.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only Normal-, Grass-, Electric-, Bug-, Flying-, Poison-, Ground-, and Dark-type Pokémon are eligible."
-        },
-        {
-            "title": "Master League: Mega Edition and Master League | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1800392400,
-            "end_time": 1800997200,
-            "description": "The Master League: Mega Edition and Master League will run from January 19, 2027, at 1:00 p.m. to January 26, 2027, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- No CP limit.\n- Mega-Evolved Pokémon are allowed.\n- All Pokémon are eligible."
-        },
-        {
-            "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1800997200,
-            "end_time": 1801602000,
-            "description": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from January 26, 2027, at 1:00 p.m. to February 2, 2027, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- No CP limit.\n- Mega-Evolved Pokémon are allowed."
-        },
-        {
-            "title": "Great League: Mega Edition and Master League | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1801602000,
-            "end_time": 1802206800,
-            "description": "The Great League: Mega Edition and Master League will run from February 2, 2027, at 1:00 p.m. to February 9, 2027, at 1:00 p.m. PT.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- All Pokémon are eligible."
-        },
-        {
-            "title": "Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1802206800,
-            "end_time": 1802811600,
-            "description": "The Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup will run from February 9, 2027, at 1:00 p.m. to February 16, 2027, at 1:00 p.m. PT.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only red- or pink-colored Pokémon are eligible.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pokémon are eligible.\n- Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pokémon are not eligible.\nThe following Pokémon will not be allowed.\n- Nidorina\n- Grimer\n- Lanturn\n- Magcargo\n- Sableye\n- Mega Sableye\n- Pachirisu\n- Drapion\n- Crustle\n- Malamar\n- Mega Malamar\n- Dragalge\n- Charjabug\n- Minior (Meteor Form)\n- Carkol\n- Coalossal"
-        },
-        {
-            "title": "Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1802811600,
-            "end_time": 1803416400,
-            "description": "The Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup will run from February 16, 2027, at 1:00 p.m. to February 23, 2027, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- No CP limit.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Only Pokémon caught during the Daydream Destinations Season are eligible.*\n- Mythical Pokémon are not eligible.\n*Pokémon must be caught between December 1, 2026, at 1:00 p.m. and March 2, 2027, at 1:00 p.m. PST.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pokémon are eligible.\n- Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pokémon are not eligible.\nThe following Pokémon will not be allowed.\n- Nidorina\n- Grimer\n- Lanturn\n- Magcargo\n- Sableye\n- Mega Sableye\n- Pachirisu\n- Drapion\n- Crustle\n- Malamar\n- Mega Malamar\n- Dragalge\n- Charjabug\n- Minior (Meteor Form)\n- Carkol\n- Coalossal"
-        },
-        {
-            "title": "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations",
-            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-            "category": "GO Battle League",
-            "details": {},
-            "is_local_time": false,
-            "start_time": 1803416400,
-            "end_time": 1804021200,
-            "description": "The Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition will run from February 23, 2027, at 1:00 p.m. to March 2, 2027, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- No CP limit.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Only Pokémon caught during the Daydream Destinations Season are eligible.*\n- Mythical Pokémon are not eligible.\n*Pokémon must be caught between December 1, 2026, at 1:00 p.m. and March 2, 2027, at 1:00 p.m. PST."
-        }
-    ],
-    "Raid Battles": [
-        {
-            "title": "Mega Slowbro in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Slowbro",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_51.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Mega Slowbro",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_51_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Slowbro",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-02T06:00:00",
-            "end_time": "2026-12-08T22:00:00",
-            "description": "Mega Slowbro will be in Mega Raids from December 2, 2026 at 6 am to December 8, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
-        },
-        {
-            "title": "Regidrago in 5-star Raid Battles",
-            "article_url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/regidrago.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Regidrago",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Regidrago",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.s.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-02T06:00:00",
-            "end_time": "2026-12-08T22:00:00",
-            "description": "Regidrago will be in five-star raid battles from December 2, 2026 to December 8, 2026.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Regidrago from 6:00 p.m. to 7:00 p.m. local time on December 2."
-        },
-        {
-            "title": "Mega Gengar in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Gengar",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Gengar",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mega Gengar",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-09T06:00:00",
-            "end_time": "2026-12-15T22:00:00",
-            "description": "Mega Gengar will be in Mega Raids from December 9, 2026 at 6 am to December 15, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
-        },
-        {
-            "title": "Pokémon Champions Celebration 5-star Raid Battles",
-            "article_url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Cobalion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Heatran",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Latias",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Latios",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Regidrago",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Regieleki",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Terrakion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Virizion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Cobalion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Heatran",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Latias",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Latios",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Regidrago",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Regieleki",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Terrakion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Virizion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-09T06:00:00",
-            "end_time": "2026-12-15T22:00:00",
-            "description": "As part of the Pokémon Champions Celebration Event, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago will have scheduled appearances in five-star raid battles from December 9, 2026 to December 15, 2026. They are part of the Seasonal rotation; the daily schedule has not been announced yet.\nThe Special Background will only be available for the duration of the Pokémon Champions Celebration Event, which ends on December 14 at 8:00 p.m. local time.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour from 6:00 p.m. to 7:00 p.m. local time on December 9."
-        },
-        {
-            "title": "Ho-Oh in 5-star Raid Battles",
-            "article_url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/hooh.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Ho-Oh",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Ho-Oh",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-16T06:00:00",
-            "end_time": "2026-12-22T22:00:00",
-            "description": "Ho-Oh will be in five-star raid battles from December 16, 2026 to December 22, 2026.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Ho-Oh from 6:00 p.m. to 7:00 p.m. local time on December 16."
-        },
-        {
-            "title": "Mega Skarmory in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Skarmory",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega Skarmory.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Mega Skarmory",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny Mega Skarmory.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Skarmory",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_227_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-16T06:00:00",
-            "end_time": "2026-12-22T22:00:00",
-            "description": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
-        },
-        {
-            "title": "Lugia in 5-star Raid Battles",
-            "article_url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Lugia",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Lugia",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-23T06:00:00",
-            "end_time": "2026-12-29T22:00:00",
-            "description": "Lugia will be in five-star raid battles from December 23, 2026 to December 29, 2026.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Lugia from 6:00 p.m. to 7:00 p.m. local time on December 23."
-        },
-        {
-            "title": "Mega Glalie in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Glalie",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Glalie",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_362_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mega Glalie",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-23T06:00:00",
-            "end_time": "2026-12-29T22:00:00",
-            "description": "Mega Glalie will be in Mega Raids from December 23, 2026 at 6 am to December 29, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
-        },
-        {
-            "title": "Shadow Dialga in Shadow Raids",
-            "article_url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/dialgaraids.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Dialga",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_483_00.png",
-                        "shiny_available": false
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Dialga",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_483_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-02T06:00:00",
-            "end_time": "2027-01-05T22:00:00",
-            "description": "Shadow Dialga will appear in five-star Shadow Raids from December 2, 2026 to January 5, 2027."
-        },
-        {
-            "title": "Mega Falinks in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Falinks",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Falinks",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mega Falinks",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.s.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-30T06:00:00",
-            "end_time": "2027-01-05T22:00:00",
-            "description": "Mega Falinks will be in Mega Raids from December 30, 2026 at 6 am to January 5, 2027 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
-        },
-        {
-            "title": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
-            "article_url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/tornadus-thundurus-landorus-go-tour.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Landorus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Thundurus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Tornadus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Landorus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Thundurus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Tornadus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-30T06:00:00",
-            "end_time": "2027-01-05T22:00:00",
-            "description": "Tornadus (Therian), Thundurus (Therian), and Landorus (Therian) will be in five-star raid battles from December 30, 2026 to January 5, 2027.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) from 6:00 p.m. to 7:00 p.m. local time on December 30."
-        }
-    ],
-    "Raid Hour": [
-        {
-            "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20261209/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-09T18:00:00",
-            "end_time": "2026-12-09T19:00:00",
-            "description": "A Raid Hour featuring Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
-        },
-        {
-            "title": "Ho-Oh Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20261216/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-16T18:00:00",
-            "end_time": "2026-12-16T19:00:00",
-            "description": "A Raid Hour featuring Ho-Oh is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
-        },
-        {
-            "title": "Lugia Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20261223/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-23T18:00:00",
-            "end_time": "2026-12-23T19:00:00",
-            "description": "A Raid Hour featuring Lugia is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
-        },
-        {
-            "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20261230/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-30T18:00:00",
-            "end_time": "2026-12-30T19:00:00",
-            "description": "A Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
-        }
-    ],
     "Pokémon Spotlight Hour": [
         {
             "title": "Starly Spotlight Hour",
@@ -1420,33 +780,8 @@
                         "shiny_available": false
                     },
                     {
-                        "name": "Minior (Green Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_010_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Indigo Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_012_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Orange Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_008_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
                         "name": "Minior (Red Core)",
                         "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Violet Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_013_uk_n_00000000_f_n.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Minior (Yellow Core)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_009_uk_n_00000000_f_n.png",
                         "shiny_available": false
                     }
                 ],
@@ -1981,6 +1316,556 @@
             "start_time": "2027-08-10T17:00:00",
             "end_time": "2027-08-15T23:59:00",
             "description": "Explore by starlight during the Perseids meteor shower for a chance to encounter Minior in Pokémon GO!\nThis Minior Shower runs from August 10, 2027 at 5:00 p.m. to August 15, 2027 at 11:59 p.m. local time."
+        }
+    ],
+    "Max Mondays": [
+        {
+            "title": "Dynamax Eevee during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2026-12-14/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-14T06:00:00",
+            "end_time": "2026-12-14T21:00:00",
+            "description": "Dynamax Eevee may appear in Max Battles from December 14, 2026 through December 20, 2026.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 14, 2026, the featured Dynamax Pokémon is Eevee.\n- Eevee"
+        },
+        {
+            "title": "Dynamax Alolan Sandshrew during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2026-12-21/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-21T06:00:00",
+            "end_time": "2026-12-21T21:00:00",
+            "description": "Dynamax Alolan Sandshrew may appear in Max Battles from December 21, 2026 through December 27, 2026.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 21, 2026, the featured Dynamax Pokémon is Alolan Sandshrew.\n- Alolan Sandshrew"
+        },
+        {
+            "title": "Dynamax Magikarp during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2026-12-28/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-28T06:00:00",
+            "end_time": "2026-12-28T21:00:00",
+            "description": "Dynamax Magikarp may appear in Max Battles from December 28, 2026 through January 3, 2027.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 28, 2026, the featured Dynamax Pokémon is Magikarp.\n- Magikarp"
+        }
+    ],
+    "GO Battle League": [
+        {
+            "title": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1796763600,
+            "end_time": 1797368400,
+            "description": "The Great League: Mega Edition and Mountain Cup: Great League Edition will run from December 8, 2026, at 1:00 p.m. to December 15, 2026, at 1:00 p.m. PT.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only Rock-, Ground-, Ice-, and Steel-type Pokémon are eligible."
+        },
+        {
+            "title": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1797368400,
+            "end_time": 1797973200,
+            "description": "The Ultra League: Mega Edition and Holiday Cup: Great League Edition will run from December 15, 2026, at 1:00 p.m. to December 22, 2026, at 1:00 p.m. PT.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible."
+        },
+        {
+            "title": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1797973200,
+            "end_time": 1798578000,
+            "description": "The Master League: Mega Edition and Holiday Cup: Great League Edition will run from December 22, 2026, at 1:00 p.m. to December 29, 2026, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- No CP limit.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only Normal-, Grass-, Electric-, Flying-, Ice-, and Ghost-type Pokémon are eligible."
+        },
+        {
+            "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1798578000,
+            "end_time": 1799182800,
+            "description": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from December 29, 2026, at 1:00 p.m. to January 5, 2027, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- No CP limit.\n- Mega-Evolved Pokémon are allowed."
+        },
+        {
+            "title": "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1799182800,
+            "end_time": 1799787600,
+            "description": "The Great League: Mega Edition and Fighting Cup: Great League Edition will run from January 5, 2027, at 1:00 p.m. to January 12, 2027, at 1:00 p.m. PT.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only Fighting-type Pokémon are eligible.\n- Flying-, Psychic-, and Ghost-type Pokémon are not eligible."
+        },
+        {
+            "title": "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1799787600,
+            "end_time": 1800392400,
+            "description": "The Ultra League: Mega Edition and Jungle Cup: Great League Edition will run from January 12, 2027, at 1:00 p.m. to January 19, 2027, at 1:00 p.m. PT.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only Normal-, Grass-, Electric-, Bug-, Flying-, Poison-, Ground-, and Dark-type Pokémon are eligible."
+        },
+        {
+            "title": "Master League: Mega Edition and Master League | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1800392400,
+            "end_time": 1800997200,
+            "description": "The Master League: Mega Edition and Master League will run from January 19, 2027, at 1:00 p.m. to January 26, 2027, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- No CP limit.\n- Mega-Evolved Pokémon are allowed.\n- All Pokémon are eligible."
+        },
+        {
+            "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1800997200,
+            "end_time": 1801602000,
+            "description": "The Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition will run from January 26, 2027, at 1:00 p.m. to February 2, 2027, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- No CP limit.\n- Mega-Evolved Pokémon are allowed."
+        },
+        {
+            "title": "Great League: Mega Edition and Master League | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1801602000,
+            "end_time": 1802206800,
+            "description": "The Great League: Mega Edition and Master League will run from February 2, 2027, at 1:00 p.m. to February 9, 2027, at 1:00 p.m. PT.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- All Pokémon are eligible."
+        },
+        {
+            "title": "Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1802206800,
+            "end_time": 1802811600,
+            "description": "The Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup will run from February 9, 2027, at 1:00 p.m. to February 16, 2027, at 1:00 p.m. PT.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Only red- or pink-colored Pokémon are eligible.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pokémon are eligible.\n- Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pokémon are not eligible.\nThe following Pokémon will not be allowed.\n- Nidorina\n- Grimer\n- Lanturn\n- Magcargo\n- Sableye\n- Mega Sableye\n- Pachirisu\n- Drapion\n- Crustle\n- Malamar\n- Mega Malamar\n- Dragalge\n- Charjabug\n- Minior (Meteor Form)\n- Carkol\n- Coalossal"
+        },
+        {
+            "title": "Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattleleague-master-key.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1802811600,
+            "end_time": 1803416400,
+            "description": "The Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup will run from February 16, 2027, at 1:00 p.m. to February 23, 2027, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- No CP limit.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Only Pokémon caught during the Daydream Destinations Season are eligible.*\n- Mythical Pokémon are not eligible.\n*Pokémon must be caught between December 1, 2026, at 1:00 p.m. and March 2, 2027, at 1:00 p.m. PST.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Only Electric-, Rock-, Poison-, Ice-, and Dark-type Pokémon are eligible.\n- Grass-, Ground-, Fighting-, Steel-, and Fairy-type Pokémon are not eligible.\nThe following Pokémon will not be allowed.\n- Nidorina\n- Grimer\n- Lanturn\n- Magcargo\n- Sableye\n- Mega Sableye\n- Pachirisu\n- Drapion\n- Crustle\n- Malamar\n- Mega Malamar\n- Dragalge\n- Charjabug\n- Minior (Meteor Form)\n- Carkol\n- Coalossal"
+        },
+        {
+            "title": "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations",
+            "article_url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
+            "category": "GO Battle League",
+            "details": {},
+            "is_local_time": false,
+            "start_time": 1803416400,
+            "end_time": 1804021200,
+            "description": "The Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition will run from February 23, 2027, at 1:00 p.m. to March 2, 2027, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- No CP limit.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Only Pokémon caught during the Daydream Destinations Season are eligible.*\n- Mythical Pokémon are not eligible.\n*Pokémon must be caught between December 1, 2026, at 1:00 p.m. and March 2, 2027, at 1:00 p.m. PST."
+        }
+    ],
+    "Raid Battles": [
+        {
+            "title": "Mega Gengar in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Gengar",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Gengar",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mega Gengar",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-09T06:00:00",
+            "end_time": "2026-12-15T22:00:00",
+            "description": "Mega Gengar will be in Mega Raids from December 9, 2026 at 6 am to December 15, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Pokémon Champions Celebration 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Cobalion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Heatran",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Latias",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Latios",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Regidrago",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Regieleki",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Terrakion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Virizion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Cobalion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Heatran",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Latias",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Latios",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Regidrago",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Regieleki",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Terrakion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Virizion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-09T06:00:00",
+            "end_time": "2026-12-15T22:00:00",
+            "description": "As part of the Pokémon Champions Celebration Event, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago will have scheduled appearances in five-star raid battles from December 9, 2026 to December 15, 2026. They are part of the Seasonal rotation; the daily schedule has not been announced yet.\nThe Special Background will only be available for the duration of the Pokémon Champions Celebration Event, which ends on December 14 at 8:00 p.m. local time.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour from 6:00 p.m. to 7:00 p.m. local time on December 9."
+        },
+        {
+            "title": "Ho-Oh in 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/hooh.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Ho-Oh",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Ho-Oh",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-16T06:00:00",
+            "end_time": "2026-12-22T22:00:00",
+            "description": "Ho-Oh will be in five-star raid battles from December 16, 2026 to December 22, 2026.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Ho-Oh from 6:00 p.m. to 7:00 p.m. local time on December 16."
+        },
+        {
+            "title": "Mega Skarmory in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Skarmory",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega Skarmory.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Mega Skarmory",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny Mega Skarmory.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Skarmory",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_227_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-16T06:00:00",
+            "end_time": "2026-12-22T22:00:00",
+            "description": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Lugia in 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Lugia",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Lugia",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-23T06:00:00",
+            "end_time": "2026-12-29T22:00:00",
+            "description": "Lugia will be in five-star raid battles from December 23, 2026 to December 29, 2026.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Lugia from 6:00 p.m. to 7:00 p.m. local time on December 23."
+        },
+        {
+            "title": "Mega Glalie in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Glalie",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Glalie",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_362_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mega Glalie",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-23T06:00:00",
+            "end_time": "2026-12-29T22:00:00",
+            "description": "Mega Glalie will be in Mega Raids from December 23, 2026 at 6 am to December 29, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Shadow Dialga in Shadow Raids",
+            "article_url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/dialgaraids.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Dialga",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_483_00.png",
+                        "shiny_available": false
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Dialga",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_483_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-02T06:00:00",
+            "end_time": "2027-01-05T22:00:00",
+            "description": "Shadow Dialga will appear in five-star Shadow Raids from December 2, 2026 to January 5, 2027."
+        },
+        {
+            "title": "Mega Falinks in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Falinks",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Falinks",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mega Falinks",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-30T06:00:00",
+            "end_time": "2027-01-05T22:00:00",
+            "description": "Mega Falinks will be in Mega Raids from December 30, 2026 at 6 am to January 5, 2027 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/tornadus-thundurus-landorus-go-tour.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Landorus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Thundurus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Tornadus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Landorus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Thundurus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Tornadus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-30T06:00:00",
+            "end_time": "2027-01-05T22:00:00",
+            "description": "Tornadus (Therian), Thundurus (Therian), and Landorus (Therian) will be in five-star raid battles from December 30, 2026 to January 5, 2027.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) from 6:00 p.m. to 7:00 p.m. local time on December 30."
+        }
+    ],
+    "Raid Hour": [
+        {
+            "title": "Ho-Oh Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20261216/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-16T18:00:00",
+            "end_time": "2026-12-16T19:00:00",
+            "description": "A Raid Hour featuring Ho-Oh is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
+        },
+        {
+            "title": "Lugia Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20261223/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-23T18:00:00",
+            "end_time": "2026-12-23T19:00:00",
+            "description": "A Raid Hour featuring Lugia is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
+        },
+        {
+            "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20261230/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-30T18:00:00",
+            "end_time": "2026-12-30T19:00:00",
+            "description": "A Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
         }
     ],
     "Raid Day": [
