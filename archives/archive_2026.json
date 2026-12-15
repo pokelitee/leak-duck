@@ -13957,6 +13957,164 @@
             "start_time": "2026-12-01T10:00:00",
             "end_time": "2026-12-07T20:00:00",
             "description": "Pyukumuku makes its Pokémon GO debut, and Mega Slowbro can reach the Super Max Mega Level for the first time! Enjoy event-themed wild encounters, raids, and Field Research, plus rewards and bonuses from the event GO Pass.\nTropical Paradise runs from Tuesday, December 1, at 10:00 a.m. to Monday, December 7, 2026, at 8:00 p.m. local time."
+        },
+        {
+            "title": "Pokémon Champions Celebration Event 2026",
+            "article_url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-08-pokemon-champions-celebration-event-2026/pokemon-champions-celebration-event-2026.jpg",
+            "category": "Event",
+            "details": {
+                "bonuses": [
+                    "2× Candy for catching Pokémon*",
+                    "3,000 additional XP from completing Raid Battles",
+                    "7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME",
+                    "GO Pass Deluxe: Receive up to two free Raid Passes per day from spinning Gym Photo Discs",
+                    "Increased chance to encounter Kecleon at PokéStops"
+                ],
+                "spawns": [
+                    {
+                        "name": "Absol",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_359_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Bagon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Charmander",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_004_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Cottonee",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_546_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Flamigo",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Flygon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_330_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Gible",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Grookey",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Grumpig",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_326_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mudkip",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_258_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Porygon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_137_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Starly",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Wimpod",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "raids": [
+                    {
+                        "name": "Bagon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Cobalion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Frigibax",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Garchomp",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_445_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Heatran",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Latias",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Latios",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Litten",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Raichu",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Regidrago",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Regieleki",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Rillaboom",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Terrakion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Virizion",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-08T10:00:00",
+            "end_time": "2026-12-14T20:00:00",
+            "description": "Celebrate Pokémon Champions in Pokémon GO with the Pokémon Champions Celebration Event! Look for event-themed wild encounters, raids featuring Pokémon with a Special Background, an event GO Pass, and gifts for sending Pokémon from Pokémon HOME to visit Pokémon Champions."
         }
     ],
     "PokéStop Showcase": [

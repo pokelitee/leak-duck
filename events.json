@@ -488,15 +488,46 @@
             "description": "Pokémon from Community Days in 2026 return for an end of the year celebration!\nThe year is nearly behind us, which means it’s time to reflect on all the fun everyone had during this year’s Community Days. If you missed any, now’s your chance to catch up!\nThe last Community Day of 2026 will take place over two days— Saturday, December 12, 2026, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time.\nNote: The only difference between Day 1 and Day 2 are the Pokémon appearing more frequently in the wild."
         },
         {
-            "title": "January Community Day Classic",
+            "title": "Treecko Community Day Classic",
             "article_url": "https://leekduck.com/events/january-communitydayclassic2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
             "category": "Community Day",
-            "details": {},
+            "details": {
+                "bonuses": [
+                    "1-hour Lures**",
+                    "3-hour Incense*",
+                    "3x Catch XP",
+                    "Increased Spawns"
+                ],
+                "spawns": [
+                    {
+                        "name": "Treecko",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Grovyle",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_253_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Sceptile",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_254_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Treecko",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
             "is_local_time": true,
             "start_time": "2027-01-02T14:00:00",
             "end_time": "2027-01-02T17:00:00",
-            "description": "The January Community Day Classic event will take place on January 2, 2027 from 2 pm to 5 pm. Stay tuned for more details."
+            "description": "Treecko, the Wood Gecko Pokémon, will be featured during January Community Day Classic!\nThe event takes place on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time."
         },
         {
             "title": "January Community Day",
@@ -1055,6 +1086,28 @@
             "description": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event! Choose a branching Timed Research path, battle costumed Pokémon in one-star raids, hatch baby Pokémon from 2 km Eggs, and enjoy a higher guaranteed Lucky trade limit.\nThe event runs from December 29, 2026 at 10 am to January 4, 2027 at 8 pm local time."
         },
         {
+            "title": "Winter Marathon: Warming Up",
+            "article_url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+            "category": "Event",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-05T10:00:00",
+            "end_time": "2027-01-11T20:00:00",
+            "description": "Winter Marathon: Warming Up is scheduled for January 5–11, 2027. Times are provisional. Stay tuned for event details."
+        },
+        {
+            "title": "Gone Fishing",
+            "article_url": "https://leekduck.com/events/gone-fishing-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+            "category": "Event",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-19T10:00:00",
+            "end_time": "2027-01-25T20:00:00",
+            "description": "Gone Fishing is scheduled for January 19–25, 2027. Times are provisional. Stay tuned for event details."
+        },
+        {
             "title": "Minior Showers: Eta Aquariids 2027",
             "article_url": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
             "banner_url": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
@@ -1268,6 +1321,50 @@
             "start_time": "2026-12-28T06:00:00",
             "end_time": "2026-12-28T21:00:00",
             "description": "Dynamax Magikarp may appear in Max Battles from December 28, 2026 through January 3, 2027.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 28, 2026, the featured Dynamax Pokémon is Magikarp.\n- Magikarp"
+        },
+        {
+            "title": "Dynamax Roggenrola during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2027-01-04/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-04T06:00:00",
+            "end_time": "2027-01-04T21:00:00",
+            "description": "Dynamax Roggenrola may appear in Max Battles from January 4, 2027 through January 10, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Roggenrola"
+        },
+        {
+            "title": "Dynamax Slowpoke during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2027-01-11/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-11T06:00:00",
+            "end_time": "2027-01-11T21:00:00",
+            "description": "Dynamax Slowpoke may appear in Max Battles from January 11, 2027 through January 17, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Slowpoke"
+        },
+        {
+            "title": "Dynamax Mareanie during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2027-01-18/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-18T06:00:00",
+            "end_time": "2027-01-18T21:00:00",
+            "description": "Dynamax Mareanie may appear in Max Battles from January 18, 2027 through January 24, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Mareanie"
+        },
+        {
+            "title": "Dynamax Trapinch during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2027-01-25/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-25T06:00:00",
+            "end_time": "2027-01-25T21:00:00",
+            "description": "Dynamax Trapinch may appear in Max Battles from January 25, 2027 through January 31, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Trapinch"
         }
     ],
     "GO Battle League": [
@@ -1748,6 +1845,221 @@
             "start_time": "2026-12-30T06:00:00",
             "end_time": "2027-01-05T22:00:00",
             "description": "Tornadus (Therian), Thundurus (Therian), and Landorus (Therian) will be in five-star raid battles from December 30, 2026 to January 5, 2027.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) from 6:00 p.m. to 7:00 p.m. local time on December 30."
+        },
+        {
+            "title": "Mega Latios in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Latios",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Latios",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mega Latios",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-06T06:00:00",
+            "end_time": "2027-01-12T22:00:00",
+            "description": "Mega Latios will appear in Mega Raids from January 6, 2027 through January 12, 2027.\nRaid bosses change at 6:00 a.m. local time.\nMega Latios Raid Hour will take place on January 6 from 6:00 p.m. to 7:00 p.m. local time."
+        },
+        {
+            "title": "Mega Latias in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Latias",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Latias",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mega Latias",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-13T06:00:00",
+            "end_time": "2027-01-19T22:00:00",
+            "description": "Mega Latias will appear in Mega Raids from January 13, 2027 through January 19, 2027.\nRaid bosses change at 6:00 a.m. local time.\nMega Latias Raid Hour will take place on January 13 from 6:00 p.m. to 7:00 p.m. local time."
+        },
+        {
+            "title": "Mega Mawile in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Mawile",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Mawile",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mega Mawile",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-20T06:00:00",
+            "end_time": "2027-01-26T22:00:00",
+            "description": "Mega Mawile will appear in Mega Raids from January 20, 2027 through January 26, 2027.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Entei",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Raikou",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Suicune",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Entei",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Raikou",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Suicune",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-20T06:00:00",
+            "end_time": "2027-01-26T22:00:00",
+            "description": "Raikou, Entei, and Suicune will appear in five-star raid battles from January 20, 2027 through January 26, 2027.\nRaid bosses change at 6:00 a.m. local time.\nRaikou, Entei, and Suicune Raid Hour will take place on January 20 from 6:00 p.m. to 7:00 p.m. local time."
+        },
+        {
+            "title": "Shadow Palkia in Shadow Raids",
+            "article_url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Palkia",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_484_00.png",
+                        "shiny_available": false
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-06T06:00:00",
+            "end_time": "2027-02-02T22:00:00",
+            "description": "Shadow Palkia will appear in five-star Shadow Raids from January 6, 2027 through February 2, 2027."
+        },
+        {
+            "title": "Mega Steelix in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Steelix",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Mega Steelix",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Steelix",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_208_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-27T06:00:00",
+            "end_time": "2027-02-02T22:00:00",
+            "description": "Mega Steelix will appear in Mega Raids from January 27, 2027 through February 2, 2027.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Reshiram in 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/reshiram.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Reshiram",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Reshiram",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-27T06:00:00",
+            "end_time": "2027-02-02T22:00:00",
+            "description": "Reshiram will appear in five-star raid battles from January 27, 2027 through February 2, 2027.\nRaid bosses change at 6:00 a.m. local time.\nReshiram Raid Hour will take place on January 27 from 6:00 p.m. to 7:00 p.m. local time."
         }
     ],
     "Raid Hour": [
@@ -1783,6 +2095,50 @@
             "start_time": "2026-12-30T18:00:00",
             "end_time": "2026-12-30T19:00:00",
             "description": "A Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
+        },
+        {
+            "title": "Mega Latios Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270106/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-06T18:00:00",
+            "end_time": "2027-01-06T19:00:00",
+            "description": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+        },
+        {
+            "title": "Mega Latias Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270113/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-13T18:00:00",
+            "end_time": "2027-01-13T19:00:00",
+            "description": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+        },
+        {
+            "title": "Raikou, Entei, and Suicune Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270120/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-20T18:00:00",
+            "end_time": "2027-01-20T19:00:00",
+            "description": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
+        },
+        {
+            "title": "Reshiram Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270127/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-27T18:00:00",
+            "end_time": "2027-01-27T19:00:00",
+            "description": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
         }
     ],
     "Pokémon Spotlight Hour": [
@@ -1847,6 +2203,92 @@
             "start_time": "2026-12-31T18:00:00",
             "end_time": "2026-12-31T19:00:00",
             "description": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.\nDecember 31: The featured Pokémon are Plusle and Minun and the special bonus is 2× Catch Candy."
+        },
+        {
+            "title": "Machop Spotlight Hour",
+            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+            "category": "Pokémon Spotlight Hour",
+            "details": {
+                "spawns": [
+                    {
+                        "name": "Machop",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-07T18:00:00",
+            "end_time": "2027-01-07T19:00:00",
+            "description": "Machop will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Candy."
+        },
+        {
+            "title": "Shroomish Spotlight Hour",
+            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+            "category": "Pokémon Spotlight Hour",
+            "details": {
+                "spawns": [
+                    {
+                        "name": "Shroomish",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-14T18:00:00",
+            "end_time": "2027-01-14T19:00:00",
+            "description": "Shroomish will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 14. The special bonus is 2× Catch Stardust."
+        },
+        {
+            "title": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+            "category": "Pokémon Spotlight Hour",
+            "details": {
+                "spawns": [
+                    {
+                        "name": "Finneon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Goldeen",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Remoraid",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-21T18:00:00",
+            "end_time": "2027-01-21T19:00:00",
+            "description": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP."
+        },
+        {
+            "title": "Stunky Spotlight Hour",
+            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+            "category": "Pokémon Spotlight Hour",
+            "details": {
+                "spawns": [
+                    {
+                        "name": "Stunky",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-28T18:00:00",
+            "end_time": "2027-01-28T19:00:00",
+            "description": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP."
         }
     ],
     "Raid Day": [
@@ -1937,11 +2379,17 @@
             "article_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
             "banner_url": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
             "category": "Choose Your Path",
-            "details": {},
+            "details": {
+                "bonuses": [
+                    "Battle (Team GO Rocket) — Extra Mysterious Components from Team GO Rocket Grunts",
+                    "Catch (Candy) — Additional Candy for catching Pokémon with Nice Throws or better",
+                    "Explore (Hatch) — 1/2 Egg Hatch Distance"
+                ]
+            },
             "is_local_time": true,
             "start_time": "2026-12-15T10:00:00",
             "end_time": "2026-12-21T20:00:00",
-            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week.\nYou may have different research opportunities than other Trainers."
+            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week."
         },
         {
             "title": "Choose Your Path: Daydream Destinations (January 12, 2027)",
