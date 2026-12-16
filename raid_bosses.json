@@ -1,57 +1,76 @@
 {
     "1-Star Raids": [
         {
-            "name": "Bagon",
+            "name": "Sableye",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm371.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm302.icon.png",
             "tier": 1,
             "cp_range": {
-                "min": 612,
-                "max": 660
+                "min": 789,
+                "max": 843
             },
             "boosted_cp_range": {
-                "min": 765,
-                "max": 826
+                "min": 986,
+                "max": 1054
             },
             "types": [
-                "Dragon"
+                "Dark",
+                "Ghost"
             ],
             "is_shadow": false
         },
         {
-            "name": "Litten",
+            "name": "Meditite",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm307.icon.png",
             "tier": 1,
             "cp_range": {
-                "min": 545,
-                "max": 591
+                "min": 359,
+                "max": 396
             },
             "boosted_cp_range": {
-                "min": 682,
-                "max": 739
+                "min": 449,
+                "max": 495
             },
             "types": [
-                "Fire"
+                "Fighting",
+                "Psychic"
             ],
             "is_shadow": false
         },
         {
-            "name": "Frigibax",
+            "name": "Timburr",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm532.icon.png",
             "tier": 1,
             "cp_range": {
-                "min": 662,
-                "max": 712
+                "min": 699,
+                "max": 751
             },
             "boosted_cp_range": {
-                "min": 827,
-                "max": 891
+                "min": 874,
+                "max": 939
             },
             "types": [
-                "Dragon",
-                "Ice"
+                "Fighting"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Yamask",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm562.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 516,
+                "max": 561
+            },
+            "boosted_cp_range": {
+                "min": 646,
+                "max": 701
+            },
+            "types": [
+                "Ghost"
             ],
             "is_shadow": false
         },
@@ -113,57 +132,57 @@
     ],
     "3-Star Raids": [
         {
-            "name": "Raichu",
+            "name": "Wobbuffet",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm202.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1180,
-                "max": 1247
+                "min": 532,
+                "max": 586
             },
             "boosted_cp_range": {
-                "min": 1476,
-                "max": 1558
+                "min": 665,
+                "max": 733
             },
             "types": [
-                "Electric"
+                "Psychic"
             ],
             "is_shadow": false
         },
         {
-            "name": "Garchomp",
+            "name": "Chimecho",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm445.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm358.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 2174,
-                "max": 2264
+                "min": 1224,
+                "max": 1291
             },
             "boosted_cp_range": {
-                "min": 2718,
-                "max": 2830
+                "min": 1530,
+                "max": 1614
             },
             "types": [
-                "Dragon",
-                "Ground"
+                "Psychic"
             ],
             "is_shadow": false
         },
         {
-            "name": "Rillaboom",
+            "name": "Hisuian Braviary",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm628.fHISUIAN.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1817,
-                "max": 1899
+                "min": 1531,
+                "max": 1608
             },
             "boosted_cp_range": {
-                "min": 2272,
-                "max": 2374
+                "min": 1914,
+                "max": 2010
             },
             "types": [
-                "Grass"
+                "Psychic",
+                "Flying"
             ],
             "is_shadow": false
         },

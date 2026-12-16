@@ -1,557 +1,4 @@
 {
-    "Community Day": [
-        {
-            "title": "December Community Day 2026",
-            "article_url": "https://leekduck.com/events/december-communityday2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-12-december-communityday2026/december-2026-community-day.jpg",
-            "category": "Community Day",
-            "details": {
-                "bonuses": [
-                    "1-hour Lures*",
-                    "1/2 Hatch Distance when Eggs are placed into Incubators during the event period",
-                    "2x Catch Candy",
-                    "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
-                    "2x Stardust for catching Pokémon",
-                    "2x XP for catching Pokémon",
-                    "3-hour Incense**",
-                    "Increased Spawns",
-                    "Trades made will require 50% less Stardust*",
-                    "Up to two Special Trades can be made per day*"
-                ],
-                "features": [
-                    {
-                        "name": "Bisharp",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_625_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Kingambit",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm983.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Pawniard",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00.png",
-                        "shiny_available": false
-                    }
-                ],
-                "spawns": [
-                    {
-                        "name": "Alolan Vulpix",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Deino",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Frigibax",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Gible",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Grookey",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Lechonk",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Nickit",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Pawniard",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Piplup",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Scorbunny",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Sobble",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Tinkatink",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Vulpix",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Zorua",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Alolan Ninetales",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_61_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Alolan Vulpix",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Arctibax",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm997.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Baxcalibur",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm998.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Bisharp",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_625_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Cinderace",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm815.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Deino",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Drizzile",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm817.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Empoleon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_395_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Frigibax",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Gabite",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_444_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Garchomp",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_445_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Gible",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Grookey",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Hydreigon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_635_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Inteleon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm818.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Kingambit",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm983.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Lechonk",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Nickit",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Ninetales",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Oinkologne",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm916.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Pawniard",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Piplup",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Prinplup",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_394_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Raboot",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm814.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Rillaboom",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Scorbunny",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Sobble",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Thievul",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm828.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Thwackey",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm811.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Tinkatink",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Tinkaton",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm959.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Tinkatuff",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm958.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Vulpix",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Zoroark",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm571.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Zorua",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Zweilous",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_634_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ],
-                "moves": [
-                    {
-                        "name": "Alolan Ninetales",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_61.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Alolan Vulpix",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Arctibax",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm997.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Baxcalibur",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm998.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Bisharp",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_625_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Cinderace",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm815.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Deino",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Drizzile",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm817.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Empoleon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_395_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Frigibax",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Gabite",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_444_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Garchomp",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_445_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Gible",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Grookey",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Hydreigon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_635_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Inteleon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm818.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Kingambit",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm983.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Lechonk",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Nickit",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Ninetales",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Oinkologne",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm916.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Pawniard",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Piplup",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Prinplup",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_394_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Raboot",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm814.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Rillaboom",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Scorbunny",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Sobble",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Thievul",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm828.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Thwackey",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm811.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Tinkatink",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Tinkaton",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm959.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Tinkatuff",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm958.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Vulpix",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Zoroark",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm571.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Zorua",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.icon.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Zweilous",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_634_00.png",
-                        "shiny_available": false
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-12T14:00:00",
-            "end_time": "2026-12-13T17:00:00",
-            "description": "Pokémon from Community Days in 2026 return for an end of the year celebration!\nThe year is nearly behind us, which means it’s time to reflect on all the fun everyone had during this year’s Community Days. If you missed any, now’s your chance to catch up!\nThe last Community Day of 2026 will take place over two days— Saturday, December 12, 2026, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time.\nNote: The only difference between Day 1 and Day 2 are the Pokémon appearing more frequently in the wild."
-        },
-        {
-            "title": "Treecko Community Day Classic",
-            "article_url": "https://leekduck.com/events/january-communitydayclassic2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
-            "category": "Community Day",
-            "details": {
-                "bonuses": [
-                    "1-hour Lures**",
-                    "3-hour Incense*",
-                    "3x Catch XP",
-                    "Increased Spawns"
-                ],
-                "spawns": [
-                    {
-                        "name": "Treecko",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Grovyle",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_253_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Sceptile",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_254_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Treecko",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-02T14:00:00",
-            "end_time": "2027-01-02T17:00:00",
-            "description": "Treecko, the Wood Gecko Pokémon, will be featured during January Community Day Classic!\nThe event takes place on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time."
-        },
-        {
-            "title": "January Community Day",
-            "article_url": "https://leekduck.com/events/january-communityday2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
-            "category": "Community Day",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-16T14:00:00",
-            "end_time": "2027-01-16T17:00:00",
-            "description": "The January Community Day event will take place on January 16, 2027 from 2 pm to 5 pm. Stay tuned for more details."
-        },
-        {
-            "title": "February Community Day",
-            "article_url": "https://leekduck.com/events/february-communityday2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
-            "category": "Community Day",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-02-06T14:00:00",
-            "end_time": "2027-02-06T17:00:00",
-            "description": "The February Community Day event will take place on February 6, 2027 from 2 pm to 5 pm. Stay tuned for more details."
-        }
-    ],
     "Event": [
         {
             "title": "Pokémon Champions Celebration Event 2026",
@@ -1088,13 +535,121 @@
         {
             "title": "Winter Marathon: Warming Up",
             "article_url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
             "category": "Event",
-            "details": {},
+            "details": {
+                "bonuses": [
+                    "2× XP for spinning PokéStops with the free GO Pass",
+                    "3× XP for spinning PokéStops with GO Pass Deluxe",
+                    "Boosted Shiny odds for Machop and Scraggy",
+                    "¼ Egg Hatch Distance for Eggs incubated during the event with GO Pass Deluxe",
+                    "½ Egg Hatch Distance for Eggs incubated during the event with the free GO Pass"
+                ],
+                "features": [
+                    {
+                        "name": "Clobbopus",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm852.s.icon.png",
+                        "shiny_available": false
+                    }
+                ],
+                "spawns": [
+                    {
+                        "name": "Machop",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Makuhita",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_296_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mankey",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_056_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Scraggy",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_559_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "eggs": [
+                    {
+                        "name": "Clobbopus",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm852.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Galarian Farfetch'd",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_083_31.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Riolu",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_447_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Tyrogue",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_236_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "research": [
+                    {
+                        "name": "Clobbopus",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm852.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Crabrawler",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Flamigo",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Machop",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mankey",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_056_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Marathon Visor Pikachu",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fVISOR_2026.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Scraggy",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_559_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Clobbopus",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm852.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Grapploct",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm853.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
             "is_local_time": true,
             "start_time": "2027-01-05T10:00:00",
             "end_time": "2027-01-11T20:00:00",
-            "description": "Winter Marathon: Warming Up is scheduled for January 5–11, 2027. Times are provisional. Stay tuned for event details."
+            "description": "Hatch event-themed 5 km Eggs, unlock bonuses through the Winter Marathon GO Pass, and complete free Timed Research to encounter Pikachu wearing a marathon visor.\nWinter Marathon: Warming Up runs from Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time."
         },
         {
             "title": "Gone Fishing",
@@ -2389,7 +1944,7 @@
             "is_local_time": true,
             "start_time": "2026-12-15T10:00:00",
             "end_time": "2026-12-21T20:00:00",
-            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week."
+            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nTrainers may receive the weekly or daily version. Choose Explore, Catch, or Battle to determine your Timed Research tasks and bonus."
         },
         {
             "title": "Choose Your Path: Daydream Destinations (January 12, 2027)",
@@ -2427,6 +1982,17 @@
     ],
     "Timed Research": [
         {
+            "title": "Holiday Gift Timed Research",
+            "article_url": "https://leekduck.com/events/holiday-gift-timed-research/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+            "category": "Timed Research",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-25T00:00:00",
+            "end_time": "2026-12-28T20:00:00",
+            "description": "Log in to Pokémon GO on Friday, December 25, 2026, to receive the Holiday Gift Timed Research announced in the in-game news.\nComplete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time."
+        },
+        {
             "title": "Pokémon GO and Duolingo Timed Research",
             "article_url": "https://leekduck.com/events/duolingo-timed-research-2026/",
             "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
@@ -2459,6 +2025,118 @@
             "start_time": "2026-11-17T10:00:00",
             "end_time": "2026-12-31T23:59:00",
             "description": "Pokémon GO and Duolingo are teaming up! Do at least one Duolingo lesson a day for seven days to earn an offer code for Timed Research in Pokémon GO. Complete the research to earn XP, Stardust, and encounters with Pikachu, Meowth, Chatot, and Lucario that have a Special Background.\nDuo’s Pokémon Party, the limited-time Duolingo quest, starts on Tuesday, November 17, 2026, at 10:00 a.m. JST (Monday, November 16, at 5:00 p.m. PST)."
+        },
+        {
+            "title": "Earn XP Every Day",
+            "article_url": "https://leekduck.com/events/earn-xp-every-day/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+            "category": "Timed Research",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-15T10:00:00",
+            "end_time": "2027-01-03T10:00:00",
+            "description": "Complete daily Timed Research in the Events tab to earn up to 27,000 XP per day. Pokémon GO announced a total of 540,000 XP across 20 days.\nComplete each day’s tasks and claim the rewards before 10:00 a.m. local time the next day."
+        }
+    ],
+    "Community Day": [
+        {
+            "title": "Treecko Community Day Classic",
+            "article_url": "https://leekduck.com/events/january-communitydayclassic2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
+            "category": "Community Day",
+            "details": {
+                "bonuses": [
+                    "1-hour Lures**",
+                    "3-hour Incense*",
+                    "3x Catch XP",
+                    "Increased Spawns"
+                ],
+                "spawns": [
+                    {
+                        "name": "Treecko",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Grovyle",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_253_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Sceptile",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_254_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Treecko",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-02T14:00:00",
+            "end_time": "2027-01-02T17:00:00",
+            "description": "Treecko, the Wood Gecko Pokémon, will be featured during January Community Day Classic!\nThe event takes place on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time."
+        },
+        {
+            "title": "Charcadet Community Day",
+            "article_url": "https://leekduck.com/events/january-communityday2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
+            "category": "Community Day",
+            "details": {
+                "bonuses": [
+                    "1-hour Lures*",
+                    "2x Catch Candy",
+                    "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
+                    "3-hour Incense",
+                    "3x Catch Stardust",
+                    "50% less Stardust for trades*",
+                    "Increased Spawns",
+                    "One additional Special Trade for a maximum of two for the day*"
+                ],
+                "spawns": [
+                    {
+                        "name": "Charcadet",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Armarouge",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm936.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Ceruledge",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm937.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Charcadet",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-16T14:00:00",
+            "end_time": "2027-01-16T17:00:00",
+            "description": "Charcadet, the Fire Child Pokémon, is the featured Pokémon for January Community Day.\nThe event takes place on Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time."
+        },
+        {
+            "title": "February Community Day",
+            "article_url": "https://leekduck.com/events/february-communityday2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+            "category": "Community Day",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-02-06T14:00:00",
+            "end_time": "2027-02-06T17:00:00",
+            "description": "The February Community Day event will take place on February 6, 2027 from 2 pm to 5 pm. Stay tuned for more details."
         }
     ],
     "GO Pass": [
