@@ -14242,6 +14242,41 @@
             "start_time": "2026-12-08T10:00:00",
             "end_time": "2026-12-14T20:00:00",
             "description": "Celebrate Pokémon Champions in Pokémon GO with the Pokémon Champions Celebration Event! Look for event-themed wild encounters, raids featuring Pokémon with a Special Background, an event GO Pass, and gifts for sending Pokémon from Pokémon HOME to visit Pokémon Champions."
+        },
+        {
+            "title": "Minior Showers: Geminids 2026",
+            "article_url": "https://leekduck.com/events/minior-showers-geminids-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
+            "category": "Event",
+            "details": {
+                "bonuses": [
+                    "Increased Stardust for catching Minior",
+                    "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day"
+                ],
+                "features": [
+                    {
+                        "name": "Minior (Blue Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_011_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Minior (Red Core)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_007_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    }
+                ],
+                "spawns": [
+                    {
+                        "name": "Minior (Meteor Form)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png",
+                        "shiny_available": false
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-11T17:00:00",
+            "end_time": "2026-12-16T23:59:00",
+            "description": "Explore by starlight during the Geminids meteor shower for a chance to encounter Minior in Pokémon GO!\nThis Minior Shower runs from December 11, 2026 at 5:00 p.m. to December 16, 2026 at 11:59 p.m. local time."
         }
     ],
     "PokéStop Showcase": [
