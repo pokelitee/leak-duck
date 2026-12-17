@@ -1,565 +1,4 @@
 {
-    "Raid Battles": [
-        {
-            "title": "Mega Gengar in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Gengar",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Gengar",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mega Gengar",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_094_51_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-09T06:00:00",
-            "end_time": "2026-12-15T22:00:00",
-            "description": "Mega Gengar will be in Mega Raids from December 9, 2026 at 6 am to December 15, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
-        },
-        {
-            "title": "Pokémon Champions Celebration 5-star Raid Battles",
-            "article_url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Cobalion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Heatran",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Latias",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Latios",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Regidrago",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Regieleki",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Terrakion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Virizion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Cobalion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Heatran",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Latias",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Latios",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Regidrago",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Regieleki",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Terrakion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Virizion",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-09T06:00:00",
-            "end_time": "2026-12-15T22:00:00",
-            "description": "As part of the Pokémon Champions Celebration Event, Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago will have scheduled appearances in five-star raid battles from December 9, 2026 to December 15, 2026. They are part of the Seasonal rotation; the daily schedule has not been announced yet.\nThe Special Background will only be available for the duration of the Pokémon Champions Celebration Event, which ends on December 14 at 8:00 p.m. local time.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour from 6:00 p.m. to 7:00 p.m. local time on December 9."
-        },
-        {
-            "title": "Ho-Oh in 5-star Raid Battles",
-            "article_url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/hooh.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Ho-Oh",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Ho-Oh",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-16T06:00:00",
-            "end_time": "2026-12-22T22:00:00",
-            "description": "Ho-Oh will be in five-star raid battles from December 16, 2026 to December 22, 2026.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Ho-Oh from 6:00 p.m. to 7:00 p.m. local time on December 16."
-        },
-        {
-            "title": "Mega Skarmory in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Skarmory",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega Skarmory.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Mega Skarmory",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny Mega Skarmory.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Skarmory",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_227_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-16T06:00:00",
-            "end_time": "2026-12-22T22:00:00",
-            "description": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
-        },
-        {
-            "title": "Lugia in 5-star Raid Battles",
-            "article_url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Lugia",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Lugia",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-23T06:00:00",
-            "end_time": "2026-12-29T22:00:00",
-            "description": "Lugia will be in five-star raid battles from December 23, 2026 to December 29, 2026.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Lugia from 6:00 p.m. to 7:00 p.m. local time on December 23."
-        },
-        {
-            "title": "Mega Glalie in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Glalie",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Glalie",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_362_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mega Glalie",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-23T06:00:00",
-            "end_time": "2026-12-29T22:00:00",
-            "description": "Mega Glalie will be in Mega Raids from December 23, 2026 at 6 am to December 29, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
-        },
-        {
-            "title": "Shadow Dialga in Shadow Raids",
-            "article_url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/dialgaraids.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Dialga",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_483_00.png",
-                        "shiny_available": false
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Dialga",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_483_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-02T06:00:00",
-            "end_time": "2027-01-05T22:00:00",
-            "description": "Shadow Dialga will appear in five-star Shadow Raids from December 2, 2026 to January 5, 2027."
-        },
-        {
-            "title": "Mega Falinks in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Falinks",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Falinks",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mega Falinks",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.s.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-30T06:00:00",
-            "end_time": "2027-01-05T22:00:00",
-            "description": "Mega Falinks will be in Mega Raids from December 30, 2026 at 6 am to January 5, 2027 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
-        },
-        {
-            "title": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
-            "article_url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/tornadus-thundurus-landorus-go-tour.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Landorus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Thundurus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Tornadus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Landorus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Thundurus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Tornadus (Therian)",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-30T06:00:00",
-            "end_time": "2027-01-05T22:00:00",
-            "description": "Tornadus (Therian), Thundurus (Therian), and Landorus (Therian) will be in five-star raid battles from December 30, 2026 to January 5, 2027.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) from 6:00 p.m. to 7:00 p.m. local time on December 30."
-        },
-        {
-            "title": "Mega Latios in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Latios",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Latios",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mega Latios",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.s.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-06T06:00:00",
-            "end_time": "2027-01-12T22:00:00",
-            "description": "Mega Latios will appear in Mega Raids from January 6, 2027 through January 12, 2027.\nRaid bosses change at 6:00 a.m. local time.\nMega Latios Raid Hour will take place on January 6 from 6:00 p.m. to 7:00 p.m. local time."
-        },
-        {
-            "title": "Mega Latias in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Latias",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Latias",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mega Latias",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.s.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-13T06:00:00",
-            "end_time": "2027-01-19T22:00:00",
-            "description": "Mega Latias will appear in Mega Raids from January 13, 2027 through January 19, 2027.\nRaid bosses change at 6:00 a.m. local time.\nMega Latias Raid Hour will take place on January 13 from 6:00 p.m. to 7:00 p.m. local time."
-        },
-        {
-            "title": "Mega Mawile in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Mawile",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Mawile",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Mega Mawile",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-20T06:00:00",
-            "end_time": "2027-01-26T22:00:00",
-            "description": "Mega Mawile will appear in Mega Raids from January 20, 2027 through January 26, 2027.\nRaid bosses change at 6:00 a.m. local time."
-        },
-        {
-            "title": "Raikou, Entei, and Suicune in 5-star Raid Battles",
-            "article_url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Entei",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Raikou",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Suicune",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Entei",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Raikou",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00_shiny.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Suicune",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-20T06:00:00",
-            "end_time": "2027-01-26T22:00:00",
-            "description": "Raikou, Entei, and Suicune will appear in five-star raid battles from January 20, 2027 through January 26, 2027.\nRaid bosses change at 6:00 a.m. local time.\nRaikou, Entei, and Suicune Raid Hour will take place on January 20 from 6:00 p.m. to 7:00 p.m. local time."
-        },
-        {
-            "title": "Shadow Palkia in Shadow Raids",
-            "article_url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Palkia",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_484_00.png",
-                        "shiny_available": false
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-06T06:00:00",
-            "end_time": "2027-02-02T22:00:00",
-            "description": "Shadow Palkia will appear in five-star Shadow Raids from January 6, 2027 through February 2, 2027."
-        },
-        {
-            "title": "Mega Steelix in Mega Raids",
-            "article_url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Mega Steelix",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.icon.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Mega Steelix",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.s.icon.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Steelix",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_208_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-27T06:00:00",
-            "end_time": "2027-02-02T22:00:00",
-            "description": "Mega Steelix will appear in Mega Raids from January 27, 2027 through February 2, 2027.\nRaid bosses change at 6:00 a.m. local time."
-        },
-        {
-            "title": "Reshiram in 5-star Raid Battles",
-            "article_url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/reshiram.jpg",
-            "category": "Raid Battles",
-            "details": {
-                "raids": [
-                    {
-                        "name": "Reshiram",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Reshiram",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-27T06:00:00",
-            "end_time": "2027-02-02T22:00:00",
-            "description": "Reshiram will appear in five-star raid battles from January 27, 2027 through February 2, 2027.\nRaid bosses change at 6:00 a.m. local time.\nReshiram Raid Hour will take place on January 27 from 6:00 p.m. to 7:00 p.m. local time."
-        }
-    ],
     "Raid Hour": [
         {
             "title": "Ho-Oh Raid Hour",
@@ -1524,15 +963,40 @@
             "description": "Armored Mewtwo and Clone Pokémon return during Clone Special Raid Day on December 19, 2026! This all-day event features Clone Pokémon in raids and Armored Mewtwo from 2:00 p.m. to 5:00 p.m. local time."
         },
         {
-            "title": "Super Mega Raid Day",
-            "article_url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+            "title": "Froslass Super Mega Raid Day",
+            "article_url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
             "category": "Raid Day",
-            "details": {},
+            "details": {
+                "bonuses": [
+                    "An additional 5,000 Stardust from Super Mega Raids",
+                    "An additional 5,000 XP from Super Mega Raids",
+                    "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked",
+                    "Increased chance of encountering Shiny Froslass from Super Mega Raids",
+                    "Increased chance to get Rare Candy XL from Raid Battles",
+                    "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+                    "Receive up to six free Raid Passes from spinning Gym Photo Discs",
+                    "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST"
+                ],
+                "raids": [
+                    {
+                        "name": "Froslass",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_478_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Froslass",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_478_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
             "is_local_time": true,
             "start_time": "2027-01-09T14:00:00",
             "end_time": "2027-01-09T17:00:00",
-            "description": "The Super Mega Raid Day event will take place on January 9, 2027 from 2 pm to 5 pm. Stay tuned for more details."
+            "description": "A chilling spectral presence arrives! Mega Froslass makes its Pokémon GO debut during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time!"
         },
         {
             "title": "Super Mega Raid Day",
@@ -1798,6 +1262,440 @@
             "start_time": 1803416400,
             "end_time": 1804021200,
             "description": "The Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition will run from February 23, 2027, at 1:00 p.m. to March 2, 2027, at 1:00 p.m. PT.\nTrainers will also receive 4× Stardust from win rewards (this does not include end-of-set rewards).\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 2,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- No CP limit.\n- Mega-Evolved Pokémon are allowed.\n- Pokémon must be at or below 1,500 CP to enter.\n- Mega-Evolved Pokémon are allowed.\n- Only Pokémon caught during the Daydream Destinations Season are eligible.*\n- Mythical Pokémon are not eligible.\n*Pokémon must be caught between December 1, 2026, at 1:00 p.m. and March 2, 2027, at 1:00 p.m. PST."
+        }
+    ],
+    "Raid Battles": [
+        {
+            "title": "Ho-Oh in 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/hooh.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Ho-Oh",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Ho-Oh",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-16T06:00:00",
+            "end_time": "2026-12-22T22:00:00",
+            "description": "Ho-Oh will be in five-star raid battles from December 16, 2026 to December 22, 2026.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Ho-Oh from 6:00 p.m. to 7:00 p.m. local time on December 16."
+        },
+        {
+            "title": "Mega Skarmory in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Skarmory",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega Skarmory.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Mega Skarmory",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/Shiny Mega Skarmory.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Skarmory",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_227_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-16T06:00:00",
+            "end_time": "2026-12-22T22:00:00",
+            "description": "Mega Skarmory will be in Mega Raids from December 16, 2026 at 6 am to December 22, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Lugia in 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/lugia-raids.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Lugia",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Lugia",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_249_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-23T06:00:00",
+            "end_time": "2026-12-29T22:00:00",
+            "description": "Lugia will be in five-star raid battles from December 23, 2026 to December 29, 2026.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Lugia from 6:00 p.m. to 7:00 p.m. local time on December 23."
+        },
+        {
+            "title": "Mega Glalie in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Glalie",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Glalie",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_362_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mega Glalie",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-23T06:00:00",
+            "end_time": "2026-12-29T22:00:00",
+            "description": "Mega Glalie will be in Mega Raids from December 23, 2026 at 6 am to December 29, 2026 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Shadow Dialga in Shadow Raids",
+            "article_url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/dialgaraids.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Dialga",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_483_00.png",
+                        "shiny_available": false
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Dialga",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_483_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-02T06:00:00",
+            "end_time": "2027-01-05T22:00:00",
+            "description": "Shadow Dialga will appear in five-star Shadow Raids from December 2, 2026 to January 5, 2027."
+        },
+        {
+            "title": "Mega Falinks in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Falinks",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Falinks",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mega Falinks",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-30T06:00:00",
+            "end_time": "2027-01-05T22:00:00",
+            "description": "Mega Falinks will be in Mega Raids from December 30, 2026 at 6 am to January 5, 2027 at 10 pm local time.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/tornadus-thundurus-landorus-go-tour.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Landorus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Thundurus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Tornadus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Landorus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_645_12_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Thundurus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_642_12_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Tornadus (Therian)",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_12_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-30T06:00:00",
+            "end_time": "2027-01-05T22:00:00",
+            "description": "Tornadus (Therian), Thundurus (Therian), and Landorus (Therian) will be in five-star raid battles from December 30, 2026 to January 5, 2027.\nRaid bosses change at 6:00 a.m. local time.\nThere will also be a Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) from 6:00 p.m. to 7:00 p.m. local time on December 30."
+        },
+        {
+            "title": "Mega Latios in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Latios",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Latios",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mega Latios",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-06T06:00:00",
+            "end_time": "2027-01-12T22:00:00",
+            "description": "Mega Latios will appear in Mega Raids from January 6, 2027 through January 12, 2027.\nRaid bosses change at 6:00 a.m. local time.\nMega Latios Raid Hour will take place on January 6 from 6:00 p.m. to 7:00 p.m. local time."
+        },
+        {
+            "title": "Mega Latias in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Latias",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Latias",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mega Latias",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.s.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-13T06:00:00",
+            "end_time": "2027-01-19T22:00:00",
+            "description": "Mega Latias will appear in Mega Raids from January 13, 2027 through January 19, 2027.\nRaid bosses change at 6:00 a.m. local time.\nMega Latias Raid Hour will take place on January 13 from 6:00 p.m. to 7:00 p.m. local time."
+        },
+        {
+            "title": "Mega Mawile in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Mawile",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Mawile",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Mega Mawile",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-20T06:00:00",
+            "end_time": "2027-01-26T22:00:00",
+            "description": "Mega Mawile will appear in Mega Raids from January 20, 2027 through January 26, 2027.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Entei",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Raikou",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Suicune",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Entei",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Raikou",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Suicune",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-20T06:00:00",
+            "end_time": "2027-01-26T22:00:00",
+            "description": "Raikou, Entei, and Suicune will appear in five-star raid battles from January 20, 2027 through January 26, 2027.\nRaid bosses change at 6:00 a.m. local time.\nRaikou, Entei, and Suicune Raid Hour will take place on January 20 from 6:00 p.m. to 7:00 p.m. local time."
+        },
+        {
+            "title": "Shadow Palkia in Shadow Raids",
+            "article_url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Palkia",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_484_00.png",
+                        "shiny_available": false
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-06T06:00:00",
+            "end_time": "2027-02-02T22:00:00",
+            "description": "Shadow Palkia will appear in five-star Shadow Raids from January 6, 2027 through February 2, 2027."
+        },
+        {
+            "title": "Mega Steelix in Mega Raids",
+            "article_url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Mega Steelix",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.icon.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Mega Steelix",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Steelix",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_208_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-27T06:00:00",
+            "end_time": "2027-02-02T22:00:00",
+            "description": "Mega Steelix will appear in Mega Raids from January 27, 2027 through February 2, 2027.\nRaid bosses change at 6:00 a.m. local time."
+        },
+        {
+            "title": "Reshiram in 5-star Raid Battles",
+            "article_url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/reshiram.jpg",
+            "category": "Raid Battles",
+            "details": {
+                "raids": [
+                    {
+                        "name": "Reshiram",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Reshiram",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-27T06:00:00",
+            "end_time": "2027-02-02T22:00:00",
+            "description": "Reshiram will appear in five-star raid battles from January 27, 2027 through February 2, 2027.\nRaid bosses change at 6:00 a.m. local time.\nReshiram Raid Hour will take place on January 27 from 6:00 p.m. to 7:00 p.m. local time."
         }
     ],
     "Timed Research": [
