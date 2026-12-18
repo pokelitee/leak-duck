@@ -177,9 +177,10 @@ class EventPageScraper:
 
         # Final cleanup - move bonuses to details if it exists
         if "bonuses" in event_details["details"]:
-            event_details["details"]["bonuses"] = sorted(
-                list(set(event_details["details"]["bonuses"]))
-            )
+            bonuses = event_details["details"]["bonuses"]
+            texts = sorted({bonus for bonus in bonuses if isinstance(bonus, str)})
+            pokemon = [bonus for bonus in bonuses if isinstance(bonus, dict)]
+            event_details["details"]["bonuses"] = texts + pokemon
 
         return event_details
 
@@ -237,14 +238,12 @@ class EventPageScraper:
 
         if section_id in event_details["details"]:
             items = event_details["details"][section_id]
-            if items and isinstance(items[0], dict):
-                # Pokémon entries: dedupe by name (dicts aren't hashable for set()).
-                deduped_by_name = {item["name"]: item for item in items}
-                event_details["details"][section_id] = sorted(
-                    deduped_by_name.values(), key=lambda p: p["name"]
-                )
-            else:
-                event_details["details"][section_id] = sorted(list(set(items)))
+            # Pokémon entries: dedupe by name (dicts aren't hashable for set()).
+            pokemon = {item["name"]: item for item in items if isinstance(item, dict)}
+            texts = sorted({item for item in items if isinstance(item, str)})
+            event_details["details"][section_id] = texts + sorted(
+                pokemon.values(), key=lambda p: p["name"]
+            )
 
     def _parse_pokemon_list(
         self, element: Tag, section_id: str, event_details: dict[str, Any]
