@@ -1711,40 +1711,6 @@
             "description": "Log in to Pokémon GO on Friday, December 25, 2026, to receive the Holiday Gift Timed Research announced in the in-game news.\nComplete the research and claim your rewards by Monday, December 28, 2026, at 8:00 p.m. local time."
         },
         {
-            "title": "Pokémon GO and Duolingo Timed Research",
-            "article_url": "https://leekduck.com/events/duolingo-timed-research-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
-            "category": "Timed Research",
-            "details": {
-                "research": [
-                    {
-                        "name": "Chatot",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_441_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Lucario",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_448_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Meowth",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Pikachu",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_00.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-11-17T10:00:00",
-            "end_time": "2026-12-31T23:59:00",
-            "description": "Pokémon GO and Duolingo are teaming up! Do at least one Duolingo lesson a day for seven days to earn an offer code for Timed Research in Pokémon GO. Complete the research to earn XP, Stardust, and encounters with Pikachu, Meowth, Chatot, and Lucario that have a Special Background.\nDuo’s Pokémon Party, the limited-time Duolingo quest, starts on Tuesday, November 17, 2026, at 10:00 a.m. JST (Monday, November 16, at 5:00 p.m. PST)."
-        },
-        {
             "title": "Earn XP Every Day",
             "article_url": "https://leekduck.com/events/earn-xp-every-day/",
             "banner_url": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
@@ -1897,6 +1863,35 @@
         }
     ],
     "Max Battles": [
+        {
+            "title": "[Makeup] Gigantamax Inteleon Max Battle Day",
+            "article_url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-inteleon-max-battle-day-makeup.jpg",
+            "category": "Max Battles",
+            "details": {
+                "bonuses": [
+                    "1/4 the usual walking distance to earn Max Particles",
+                    "2× Max Particles from exploring",
+                    "8× Max Particles from Power Spots",
+                    "All Power Spots will host Gigantamax Battles",
+                    "Collect up to 1,600 Max Particles",
+                    "More Power Spots will be active",
+                    "Power Spots will refresh more frequently",
+                    "Up to three Special Trades for the day"
+                ],
+                "features": [
+                    {
+                        "name": "Gigantamax Inteleon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/poke_capture_0818_000_mf_g_00000000_f_n.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-17T14:00:00",
+            "end_time": "2027-01-17T17:00:00",
+            "description": "Gigantamax Inteleon returns on Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. local time. This makeup event is only available in time zones from GMT+8 through GMT+14.\nPokémon GO announced this makeup event after technical issues affected Trainers during the December 5 Max Battle Day."
+        },
         {
             "title": "Max Battle Day",
             "article_url": "https://leekduck.com/events/max-battle-day-january-2027/",
