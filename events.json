@@ -1,83 +1,4 @@
 {
-    "Raid Hour": [
-        {
-            "title": "Ho-Oh Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20261216/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-16T18:00:00",
-            "end_time": "2026-12-16T19:00:00",
-            "description": "A Raid Hour featuring Ho-Oh is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
-        },
-        {
-            "title": "Lugia Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20261223/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-23T18:00:00",
-            "end_time": "2026-12-23T19:00:00",
-            "description": "A Raid Hour featuring Lugia is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
-        },
-        {
-            "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20261230/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-30T18:00:00",
-            "end_time": "2026-12-30T19:00:00",
-            "description": "A Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
-        },
-        {
-            "title": "Mega Latios Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20270106/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-06T18:00:00",
-            "end_time": "2027-01-06T19:00:00",
-            "description": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
-        },
-        {
-            "title": "Mega Latias Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20270113/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-13T18:00:00",
-            "end_time": "2027-01-13T19:00:00",
-            "description": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
-        },
-        {
-            "title": "Raikou, Entei, and Suicune Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20270120/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-20T18:00:00",
-            "end_time": "2027-01-20T19:00:00",
-            "description": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
-        },
-        {
-            "title": "Reshiram Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20270127/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-27T18:00:00",
-            "end_time": "2027-01-27T19:00:00",
-            "description": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
-        }
-    ],
     "Event": [
         {
             "title": "Minior Showers: Geminids 2026",
@@ -1696,6 +1617,74 @@
             "start_time": "2027-01-27T06:00:00",
             "end_time": "2027-02-02T22:00:00",
             "description": "Reshiram will appear in five-star raid battles from January 27, 2027 through February 2, 2027.\nRaid bosses change at 6:00 a.m. local time.\nReshiram Raid Hour will take place on January 27 from 6:00 p.m. to 7:00 p.m. local time."
+        }
+    ],
+    "Raid Hour": [
+        {
+            "title": "Lugia Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20261223/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-23T18:00:00",
+            "end_time": "2026-12-23T19:00:00",
+            "description": "A Raid Hour featuring Lugia is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
+        },
+        {
+            "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20261230/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-30T18:00:00",
+            "end_time": "2026-12-30T19:00:00",
+            "description": "A Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
+        },
+        {
+            "title": "Mega Latios Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270106/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-06T18:00:00",
+            "end_time": "2027-01-06T19:00:00",
+            "description": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+        },
+        {
+            "title": "Mega Latias Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270113/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-13T18:00:00",
+            "end_time": "2027-01-13T19:00:00",
+            "description": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+        },
+        {
+            "title": "Raikou, Entei, and Suicune Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270120/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-20T18:00:00",
+            "end_time": "2027-01-20T19:00:00",
+            "description": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
+        },
+        {
+            "title": "Reshiram Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270127/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-27T18:00:00",
+            "end_time": "2027-01-27T19:00:00",
+            "description": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
         }
     ],
     "Timed Research": [
