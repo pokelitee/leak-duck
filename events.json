@@ -1,154 +1,4 @@
 {
-    "Pokémon Spotlight Hour": [
-        {
-            "title": "Bergmite Spotlight Hour",
-            "article_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-            "category": "Pokémon Spotlight Hour",
-            "details": {
-                "spawns": [
-                    {
-                        "name": "Bergmite",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-17T18:00:00",
-            "end_time": "2026-12-17T19:00:00",
-            "description": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.\nDecember 17: The featured Pokémon is Bergmite and the special bonus is 2× Evolution XP."
-        },
-        {
-            "title": "Delibird Spotlight Hour",
-            "article_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-            "category": "Pokémon Spotlight Hour",
-            "details": {
-                "spawns": [
-                    {
-                        "name": "Delibird",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-24T18:00:00",
-            "end_time": "2026-12-24T19:00:00",
-            "description": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.\nDecember 24: The featured Pokémon is Delibird and the special bonus is 2× Catch XP."
-        },
-        {
-            "title": "Plusle and Minun Spotlight Hour",
-            "article_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-            "category": "Pokémon Spotlight Hour",
-            "details": {
-                "spawns": [
-                    {
-                        "name": "Minun",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Plusle",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-31T18:00:00",
-            "end_time": "2026-12-31T19:00:00",
-            "description": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.\nDecember 31: The featured Pokémon are Plusle and Minun and the special bonus is 2× Catch Candy."
-        },
-        {
-            "title": "Machop Spotlight Hour",
-            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-            "category": "Pokémon Spotlight Hour",
-            "details": {
-                "spawns": [
-                    {
-                        "name": "Machop",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-07T18:00:00",
-            "end_time": "2027-01-07T19:00:00",
-            "description": "Machop will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Candy."
-        },
-        {
-            "title": "Shroomish Spotlight Hour",
-            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-            "category": "Pokémon Spotlight Hour",
-            "details": {
-                "spawns": [
-                    {
-                        "name": "Shroomish",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-14T18:00:00",
-            "end_time": "2027-01-14T19:00:00",
-            "description": "Shroomish will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 14. The special bonus is 2× Catch Stardust."
-        },
-        {
-            "title": "Goldeen, Remoraid, and Finneon Spotlight Hour",
-            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-            "category": "Pokémon Spotlight Hour",
-            "details": {
-                "spawns": [
-                    {
-                        "name": "Finneon",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Goldeen",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
-                        "shiny_available": true
-                    },
-                    {
-                        "name": "Remoraid",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-21T18:00:00",
-            "end_time": "2027-01-21T19:00:00",
-            "description": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP."
-        },
-        {
-            "title": "Stunky Spotlight Hour",
-            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-            "category": "Pokémon Spotlight Hour",
-            "details": {
-                "spawns": [
-                    {
-                        "name": "Stunky",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-28T18:00:00",
-            "end_time": "2027-01-28T19:00:00",
-            "description": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP."
-        }
-    ],
     "Raid Day": [
         {
             "title": "Clone Special Raid Day",
@@ -999,6 +849,137 @@
             "start_time": "2027-01-27T18:00:00",
             "end_time": "2027-01-27T19:00:00",
             "description": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
+        }
+    ],
+    "Pokémon Spotlight Hour": [
+        {
+            "title": "Delibird Spotlight Hour",
+            "article_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+            "category": "Pokémon Spotlight Hour",
+            "details": {
+                "spawns": [
+                    {
+                        "name": "Delibird",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-24T18:00:00",
+            "end_time": "2026-12-24T19:00:00",
+            "description": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.\nDecember 24: The featured Pokémon is Delibird and the special bonus is 2× Catch XP."
+        },
+        {
+            "title": "Plusle and Minun Spotlight Hour",
+            "article_url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+            "category": "Pokémon Spotlight Hour",
+            "details": {
+                "spawns": [
+                    {
+                        "name": "Minun",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Plusle",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-31T18:00:00",
+            "end_time": "2026-12-31T19:00:00",
+            "description": "Pokémon Spotlight Hour will feature a different Pokémon and special bonus for one hour at 6:00 p.m. local time.\nDecember 31: The featured Pokémon are Plusle and Minun and the special bonus is 2× Catch Candy."
+        },
+        {
+            "title": "Machop Spotlight Hour",
+            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+            "category": "Pokémon Spotlight Hour",
+            "details": {
+                "spawns": [
+                    {
+                        "name": "Machop",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-07T18:00:00",
+            "end_time": "2027-01-07T19:00:00",
+            "description": "Machop will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 7. The special bonus is 2× Transfer Candy."
+        },
+        {
+            "title": "Shroomish Spotlight Hour",
+            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+            "category": "Pokémon Spotlight Hour",
+            "details": {
+                "spawns": [
+                    {
+                        "name": "Shroomish",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-14T18:00:00",
+            "end_time": "2027-01-14T19:00:00",
+            "description": "Shroomish will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 14. The special bonus is 2× Catch Stardust."
+        },
+        {
+            "title": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+            "category": "Pokémon Spotlight Hour",
+            "details": {
+                "spawns": [
+                    {
+                        "name": "Finneon",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Goldeen",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Remoraid",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-21T18:00:00",
+            "end_time": "2027-01-21T19:00:00",
+            "description": "Goldeen, Remoraid, and Finneon will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 21. The special bonus is 2× Evolution XP."
+        },
+        {
+            "title": "Stunky Spotlight Hour",
+            "article_url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+            "category": "Pokémon Spotlight Hour",
+            "details": {
+                "spawns": [
+                    {
+                        "name": "Stunky",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-28T18:00:00",
+            "end_time": "2027-01-28T19:00:00",
+            "description": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP."
         }
     ],
     "Event": [
