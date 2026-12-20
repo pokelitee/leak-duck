@@ -1,20 +1,78 @@
 {
     "1-Star Raids": [
         {
-            "name": "Clone Pikachu",
-            "shiny_available": false,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fCOPY_2019.icon.png",
+            "name": "Hisuian Growlithe",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm58.fHISUIAN.icon.png",
             "tier": 1,
             "cp_range": {
-                "min": 493,
-                "max": 536
+                "min": 703,
+                "max": 755
             },
             "boosted_cp_range": {
-                "min": 616,
-                "max": 670
+                "min": 879,
+                "max": 944
             },
             "types": [
-                "Electric"
+                "Fire",
+                "Rock"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Bronzor",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm436.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 305,
+                "max": 344
+            },
+            "boosted_cp_range": {
+                "min": 381,
+                "max": 430
+            },
+            "types": [
+                "Steel",
+                "Psychic"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Helioptile",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm694.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 489,
+                "max": 533
+            },
+            "boosted_cp_range": {
+                "min": 612,
+                "max": 666
+            },
+            "types": [
+                "Electric",
+                "Normal"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Dedenne",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 991,
+                "max": 1051
+            },
+            "boosted_cp_range": {
+                "min": 1239,
+                "max": 1315
+            },
+            "types": [
+                "Electric",
+                "Fairy"
             ],
             "is_shadow": false
         },
@@ -76,58 +134,59 @@
     ],
     "3-Star Raids": [
         {
-            "name": "Clone Venusaur",
-            "shiny_available": false,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm3.fCOPY_2019.icon.png",
+            "name": "Alolan Golem",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm76.fALOLA.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1480,
-                "max": 1554
+                "min": 1608,
+                "max": 1685
             },
             "boosted_cp_range": {
-                "min": 1851,
-                "max": 1943
+                "min": 2010,
+                "max": 2106
             },
             "types": [
-                "Grass",
-                "Poison"
+                "Rock",
+                "Electric"
             ],
             "is_shadow": false
         },
         {
-            "name": "Clone Charizard",
-            "shiny_available": false,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm6.fCOPY_2019.icon.png",
+            "name": "Magneton",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm82.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1574,
-                "max": 1651
+                "min": 1348,
+                "max": 1420
             },
             "boosted_cp_range": {
-                "min": 1968,
-                "max": 2064
+                "min": 1686,
+                "max": 1775
+            },
+            "types": [
+                "Electric",
+                "Steel"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Alolan Marowak",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm105.fALOLA.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 988,
+                "max": 1048
+            },
+            "boosted_cp_range": {
+                "min": 1235,
+                "max": 1311
             },
             "types": [
                 "Fire",
-                "Flying"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Clone Blastoise",
-            "shiny_available": false,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm9.fCOPY_2019.icon.png",
-            "tier": 3,
-            "cp_range": {
-                "min": 1338,
-                "max": 1409
-            },
-            "boosted_cp_range": {
-                "min": 1673,
-                "max": 1761
-            },
-            "types": [
-                "Water"
+                "Ghost"
             ],
             "is_shadow": false
         },
@@ -190,20 +249,21 @@
     ],
     "5-Star Raids": [
         {
-            "name": "Armored Mewtwo",
-            "shiny_available": false,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0150_00_pgo_a.png",
+            "name": "Ho-Oh",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm250.icon.png",
             "tier": 5,
             "cp_range": {
-                "min": 1740,
-                "max": 1821
+                "min": 2119,
+                "max": 2207
             },
             "boosted_cp_range": {
-                "min": 2175,
-                "max": 2276
+                "min": 2649,
+                "max": 2759
             },
             "types": [
-                "Psychic"
+                "Fire",
+                "Flying"
             ],
             "is_shadow": false
         },
@@ -225,6 +285,27 @@
                 "Dragon"
             ],
             "is_shadow": true
+        }
+    ],
+    "Mega Raids": [
+        {
+            "name": "Mega Skarmory",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm227.fMEGA.icon.png",
+            "tier": "Mega Raids",
+            "cp_range": {
+                "min": 1139,
+                "max": 1204
+            },
+            "boosted_cp_range": {
+                "min": 1424,
+                "max": 1506
+            },
+            "types": [
+                "Steel",
+                "Flying"
+            ],
+            "is_shadow": false
         }
     ]
 }
