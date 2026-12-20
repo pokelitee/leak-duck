@@ -21,9 +21,9 @@
             "updated_at": "2026-12-19T08:02:49Z"
         },
         "raid_bosses.json": {
-            "sha256": "a99aeefda89deefdb43c8dc238ce8d20d7b5c5e5f1c79be5c5512d894fd855e1",
-            "size": 8555,
-            "updated_at": "2026-12-17T03:16:53Z"
+            "sha256": "39a9ae533da235b7aaccba883699d268fea8a74a44d682fd4aee64586c81694c",
+            "size": 6379,
+            "updated_at": "2026-12-20T01:01:47Z"
         },
         "research_tasks.json": {
             "sha256": "38aa3aef565254a2f6e7ec75c1a8fdce3d1c0982c57629576ddf91392455870d",
