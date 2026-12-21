@@ -16,9 +16,9 @@
             "updated_at": "2026-12-14T10:47:06Z"
         },
         "events.json": {
-            "sha256": "65abc33ad9674cf208cdeff64189b07fb9380195deef0d9860ccd7968b1a3ddb",
-            "size": 219172,
-            "updated_at": "2026-12-19T08:02:49Z"
+            "sha256": "128a0a4ecfced79dbbc24253f757f10e0db2810428fb57b2ade8d8d65dbfed0b",
+            "size": 216443,
+            "updated_at": "2026-12-21T19:01:43Z"
         },
         "raid_bosses.json": {
             "sha256": "a99aeefda89deefdb43c8dc238ce8d20d7b5c5e5f1c79be5c5512d894fd855e1",

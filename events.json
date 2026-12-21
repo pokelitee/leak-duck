@@ -1,111 +1,4 @@
 {
-    "Raid Day": [
-        {
-            "title": "Clone Special Raid Day",
-            "article_url": "https://leekduck.com/events/clone-special-raid-day-2026/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
-            "category": "Raid Day",
-            "details": {
-                "bonuses": [
-                    "2× Stardust from Raid Battles",
-                    "50% more XP from Raid Battles",
-                    "Increased chance to get Rare Candy XL from Raid Battles",
-                    "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
-                    "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time",
-                    "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST"
-                ],
-                "raids": [
-                    {
-                        "name": "Armored Mewtwo",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0150_00_pgo_a.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Blastoise",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0009_00_pgo_copy2019.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Charizard",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0006_00_pgo_copy2019.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Pikachu",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0025_00_pgo_copy2019.png",
-                        "shiny_available": false
-                    },
-                    {
-                        "name": "Venusaur",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_pm0003_00_pgo_copy2019.png",
-                        "shiny_available": false
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-19T00:00:00",
-            "end_time": "2026-12-19T23:59:00",
-            "description": "Armored Mewtwo and Clone Pokémon return during Clone Special Raid Day on December 19, 2026! This all-day event features Clone Pokémon in raids and Armored Mewtwo from 2:00 p.m. to 5:00 p.m. local time."
-        },
-        {
-            "title": "Froslass Super Mega Raid Day",
-            "article_url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
-            "category": "Raid Day",
-            "details": {
-                "bonuses": [
-                    "An additional 5,000 Stardust from Super Mega Raids",
-                    "An additional 5,000 XP from Super Mega Raids",
-                    "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked",
-                    "Increased chance of encountering Shiny Froslass from Super Mega Raids",
-                    "Increased chance to get Rare Candy XL from Raid Battles",
-                    "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
-                    "Receive up to six free Raid Passes from spinning Gym Photo Discs",
-                    "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST"
-                ],
-                "raids": [
-                    {
-                        "name": "Froslass",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_478_00.png",
-                        "shiny_available": true
-                    }
-                ],
-                "shiny": [
-                    {
-                        "name": "Froslass",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_478_00_shiny.png",
-                        "shiny_available": true
-                    }
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2027-01-09T14:00:00",
-            "end_time": "2027-01-09T17:00:00",
-            "description": "A chilling spectral presence arrives! Mega Froslass makes its Pokémon GO debut during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time!"
-        },
-        {
-            "title": "Super Mega Raid Day",
-            "article_url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-            "category": "Raid Day",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-30T14:00:00",
-            "end_time": "2027-01-30T17:00:00",
-            "description": "The Super Mega Raid Day event will take place on January 30, 2027 from 2 pm to 5 pm. Stay tuned for more details."
-        },
-        {
-            "title": "Raid Day",
-            "article_url": "https://leekduck.com/events/raid-day-february-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-            "category": "Raid Day",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-02-13T14:00:00",
-            "end_time": "2027-02-13T17:00:00",
-            "description": "The Raid Day event will take place on February 13, 2027 from 2 pm to 5 pm. Stay tuned for more details."
-        }
-    ],
     "Choose Your Path": [
         {
             "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
@@ -1965,6 +1858,66 @@
             "start_time": "2027-01-05T10:00:00",
             "end_time": "2027-02-02T10:00:00",
             "description": "Reshiram and the Lucky Trinket ring in the new year on GO Pass: January!\nThe GO Pass and GO Pass Deluxe for January will be available from January 5, 2027 at 10:00 am to February 2, 2027 at 10:00 am local time."
+        }
+    ],
+    "Raid Day": [
+        {
+            "title": "Froslass Super Mega Raid Day",
+            "article_url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
+            "category": "Raid Day",
+            "details": {
+                "bonuses": [
+                    "An additional 5,000 Stardust from Super Mega Raids",
+                    "An additional 5,000 XP from Super Mega Raids",
+                    "Froslass caught from Super Mega Raids will have Mega Level 1 unlocked",
+                    "Increased chance of encountering Shiny Froslass from Super Mega Raids",
+                    "Increased chance to get Rare Candy XL from Raid Battles",
+                    "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+                    "Receive up to six free Raid Passes from spinning Gym Photo Discs",
+                    "Remote Raid limit increased to 20 from Friday, January 8, at 4:00 p.m. to Saturday, January 9, 2027, at 8:00 p.m. PST"
+                ],
+                "raids": [
+                    {
+                        "name": "Froslass",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_478_00.png",
+                        "shiny_available": true
+                    }
+                ],
+                "shiny": [
+                    {
+                        "name": "Froslass",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_478_00_shiny.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2027-01-09T14:00:00",
+            "end_time": "2027-01-09T17:00:00",
+            "description": "A chilling spectral presence arrives! Mega Froslass makes its Pokémon GO debut during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time!"
+        },
+        {
+            "title": "Super Mega Raid Day",
+            "article_url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+            "category": "Raid Day",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-30T14:00:00",
+            "end_time": "2027-01-30T17:00:00",
+            "description": "The Super Mega Raid Day event will take place on January 30, 2027 from 2 pm to 5 pm. Stay tuned for more details."
+        },
+        {
+            "title": "Raid Day",
+            "article_url": "https://leekduck.com/events/raid-day-february-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+            "category": "Raid Day",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-02-13T14:00:00",
+            "end_time": "2027-02-13T17:00:00",
+            "description": "The Raid Day event will take place on February 13, 2027 from 2 pm to 5 pm. Stay tuned for more details."
         }
     ],
     "Research": [
