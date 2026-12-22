@@ -1,66 +1,9 @@
 {
     "1-Star Raids": [
         {
-            "name": "Hisuian Growlithe",
+            "name": "Dedenne wearing Holiday Attire",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm58.fHISUIAN.icon.png",
-            "tier": 1,
-            "cp_range": {
-                "min": 703,
-                "max": 755
-            },
-            "boosted_cp_range": {
-                "min": 879,
-                "max": 944
-            },
-            "types": [
-                "Fire",
-                "Rock"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Bronzor",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm436.icon.png",
-            "tier": 1,
-            "cp_range": {
-                "min": 305,
-                "max": 344
-            },
-            "boosted_cp_range": {
-                "min": 381,
-                "max": 430
-            },
-            "types": [
-                "Steel",
-                "Psychic"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Helioptile",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm694.icon.png",
-            "tier": 1,
-            "cp_range": {
-                "min": 489,
-                "max": 533
-            },
-            "boosted_cp_range": {
-                "min": 612,
-                "max": 666
-            },
-            "types": [
-                "Electric",
-                "Normal"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Dedenne",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.cWINTER_2024.icon.png",
             "tier": 1,
             "cp_range": {
                 "min": 991,
@@ -73,6 +16,42 @@
             "types": [
                 "Electric",
                 "Fairy"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Wooloo wearing Holiday Attire",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm831.cHOLIDAY_2024.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 366,
+                "max": 403
+            },
+            "boosted_cp_range": {
+                "min": 457,
+                "max": 504
+            },
+            "types": [
+                "Normal"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Rolycoly",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.icon.png",
+            "tier": 1,
+            "cp_range": {
+                "min": 315,
+                "max": 349
+            },
+            "boosted_cp_range": {
+                "min": 393,
+                "max": 437
+            },
+            "types": [
+                "Rock"
             ],
             "is_shadow": false
         },
@@ -134,59 +113,76 @@
     ],
     "3-Star Raids": [
         {
-            "name": "Alolan Golem",
+            "name": "Sudowoodo wearing winter attire",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm76.fALOLA.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm185.fWINTER_2025.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1608,
-                "max": 1685
+                "min": 1162,
+                "max": 1227
             },
             "boosted_cp_range": {
-                "min": 2010,
-                "max": 2106
+                "min": 1452,
+                "max": 1534
             },
             "types": [
-                "Rock",
+                "Rock"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Tangrowth wearing holiday attire",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm465.fWINTER_2026_01.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 1653,
+                "max": 1731
+            },
+            "boosted_cp_range": {
+                "min": 2067,
+                "max": 2164
+            },
+            "types": [
+                "Grass"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Charjabug wearing winter attire",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm737.fWINTER_2025.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 912,
+                "max": 970
+            },
+            "boosted_cp_range": {
+                "min": 1140,
+                "max": 1212
+            },
+            "types": [
+                "Bug",
                 "Electric"
             ],
             "is_shadow": false
         },
         {
-            "name": "Magneton",
+            "name": "Clodsire wearing holiday attire",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm82.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm980.fWINTER_2026_01.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1348,
-                "max": 1420
+                "min": 1051,
+                "max": 1115
             },
             "boosted_cp_range": {
-                "min": 1686,
-                "max": 1775
+                "min": 1313,
+                "max": 1394
             },
             "types": [
-                "Electric",
-                "Steel"
-            ],
-            "is_shadow": false
-        },
-        {
-            "name": "Alolan Marowak",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm105.fALOLA.icon.png",
-            "tier": 3,
-            "cp_range": {
-                "min": 988,
-                "max": 1048
-            },
-            "boosted_cp_range": {
-                "min": 1235,
-                "max": 1311
-            },
-            "types": [
-                "Fire",
-                "Ghost"
+                "Poison",
+                "Ground"
             ],
             "is_shadow": false
         },
