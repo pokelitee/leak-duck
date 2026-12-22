@@ -23984,6 +23984,23 @@
             "start_time": "2026-09-23T10:00:00",
             "end_time": "2026-09-28T20:00:00",
             "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week.\nYou may have different research opportunities than other Trainers. Some Trainers can choose one bonus for the week, while others can choose a bonus and receive new Timed Research each day."
+        },
+        {
+            "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+            "article_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+            "category": "Choose Your Path",
+            "details": {
+                "bonuses": [
+                    "Battle (Team GO Rocket) — Extra Mysterious Components from Team GO Rocket Grunts",
+                    "Catch (Candy) — Additional Candy for catching Pokémon with Nice Throws or better",
+                    "Explore (Hatch) — 1/2 Egg Hatch Distance"
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-12-15T10:00:00",
+            "end_time": "2026-12-21T20:00:00",
+            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nTrainers may receive the weekly or daily version. Choose Explore, Catch, or Battle to determine your Timed Research tasks and bonus."
         }
     ],
     "City Safari": [
