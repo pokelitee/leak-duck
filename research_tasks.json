@@ -1,4 +1,114 @@
 {
+    "Winter Holiday 2026 Tasks": [
+        {
+            "task": "Catch 10 Ice-type Pokémon",
+            "rewards": [
+                {
+                    "type": "encounter",
+                    "name": "Swinub",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm220.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Galarian Darumaka",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm554.fGALARIAN.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Cubchoo",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm613.icon.png"
+                }
+            ]
+        },
+        {
+            "task": "Spin 10 PokéStops or Gyms",
+            "rewards": [
+                {
+                    "type": "encounter",
+                    "name": "Alolan Sandshrew",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm27.fALOLA.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Alolan Vulpix",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm37.fALOLA.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Cetoddle",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm974.icon.png"
+                }
+            ]
+        },
+        {
+            "task": "Send 5 Gifts to friends",
+            "rewards": [
+                {
+                    "type": "encounter",
+                    "name": "Delibird",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm225.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Delibird wearing a holiday ribbon",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm225.fWINTER_2020.icon.png"
+                }
+            ]
+        },
+        {
+            "task": "Power up Pokémon 15 times",
+            "rewards": [
+                {
+                    "type": "resource",
+                    "name": "Glalie Mega Energy",
+                    "quantity": 25,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/mega_energy/Glalie Mega Energy.png"
+                }
+            ]
+        },
+        {
+            "task": "Win a raid",
+            "rewards": [
+                {
+                    "type": "encounter",
+                    "name": "Galarian Mr. Mime",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm122.fGALARIAN.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Lapras",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm131.icon.png"
+                },
+                {
+                    "type": "encounter",
+                    "name": "Sneasel",
+                    "shiny_available": false,
+                    "cp_range": null,
+                    "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm215.icon.png"
+                }
+            ]
+        }
+    ],
     "Choose Your Path: Daydream Destinations (December 15, 2026) Tasks": [
         {
             "task": "Make 5 Nice Throws",

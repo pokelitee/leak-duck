@@ -934,34 +934,54 @@
                     },
                     {
                         "name": "Winter Attire Clodsire",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm980.fWINTER_2026_01.icon.png",
                         "shiny_available": false
                     },
                     {
                         "name": "Winter Attire Paldean Wooper",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm194.fPALDEA_WINTER_2026_01.icon.png",
                         "shiny_available": false
                     },
                     {
                         "name": "Winter Attire Tangela",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm114.fWINTER_2026_01.icon.png",
                         "shiny_available": false
                     },
                     {
                         "name": "Winter Attire Tangrowth",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm465.fWINTER_2026_01.icon.png",
                         "shiny_available": false
                     }
                 ],
                 "spawns": [
+                    {
+                        "name": "Bergmite",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png",
+                        "shiny_available": true
+                    },
                     {
                         "name": "Cryogonal",
                         "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_615_00.png",
                         "shiny_available": true
                     },
                     {
+                        "name": "Galarian Darumaka",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_554_31.png",
+                        "shiny_available": true
+                    },
+                    {
                         "name": "Holiday Delibird",
                         "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm225.fWINTER_2020.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Snorunt",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_361_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Snover",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_459_00.png",
                         "shiny_available": true
                     },
                     {
@@ -971,13 +991,13 @@
                     },
                     {
                         "name": "Winter Attire Paldean Wooper",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png",
-                        "shiny_available": false
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm194.fPALDEA_WINTER_2026_01.icon.png",
+                        "shiny_available": true
                     },
                     {
                         "name": "Winter Attire Tangela",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png",
-                        "shiny_available": false
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm114.fWINTER_2026_01.icon.png",
+                        "shiny_available": true
                     }
                 ],
                 "raids": [
@@ -992,6 +1012,11 @@
                         "shiny_available": false
                     },
                     {
+                        "name": "Mega Glalie",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm362.fMEGA.icon.png",
+                        "shiny_available": false
+                    },
+                    {
                         "name": "Rolycoly",
                         "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm837.icon.png",
                         "shiny_available": false
@@ -1003,7 +1028,7 @@
                     },
                     {
                         "name": "Winter Attire Clodsire",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm980.fWINTER_2026_01.icon.png",
                         "shiny_available": false
                     },
                     {
@@ -1013,7 +1038,7 @@
                     },
                     {
                         "name": "Winter Attire Tangrowth",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm465.fWINTER_2026_01.icon.png",
                         "shiny_available": false
                     }
                 ],
@@ -1964,15 +1989,35 @@
             "description": "Gigantamax Inteleon returns on Sunday, January 17, 2027, from 2:00 p.m. to 5:00 p.m. local time. This makeup event is only available in time zones from GMT+8 through GMT+14.\nPokémon GO announced this makeup event after technical issues affected Trainers during the December 5 Max Battle Day."
         },
         {
-            "title": "Max Battle Day",
-            "article_url": "https://leekduck.com/events/max-battle-day-january-2027/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+            "title": "Gigantamax Toxtricity Max Battle Day",
+            "article_url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
             "category": "Max Battles",
-            "details": {},
+            "details": {
+                "bonuses": [
+                    "1/4 Adventuring distance to receive Max Particles**",
+                    "2× Max Particles from exploring*",
+                    "2× XP from Max Battles",
+                    "8× Max Particles from Power Spots",
+                    "Additional Power Spots will be active",
+                    "All Power Spots will host Gigantamax Battles",
+                    "From January 22 at 4:00 p.m. to January 23 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
+                    "Max Particle collection limit increased to 1,600",
+                    "Power Spots will refresh more frequently",
+                    "Up to three Special Trades for the day"
+                ],
+                "features": [
+                    {
+                        "name": "Gigantamax Toxtricity",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm849.fGIGANTAMAX.icon.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
             "is_local_time": true,
             "start_time": "2027-01-23T14:00:00",
             "end_time": "2027-01-23T17:00:00",
-            "description": "The Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm. Stay tuned for more details."
+            "description": "The Gigantamax Toxtricity Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm local time."
         }
     ],
     "Pokémon GO Tour": [
