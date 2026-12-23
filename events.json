@@ -1,124 +1,4 @@
 {
-    "Choose Your Path": [
-        {
-            "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-            "article_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-            "category": "Choose Your Path",
-            "details": {
-                "bonuses": [
-                    "Battle (Team GO Rocket) — Extra Mysterious Components from Team GO Rocket Grunts",
-                    "Catch (Candy) — Additional Candy for catching Pokémon with Nice Throws or better",
-                    "Explore (Hatch) — 1/2 Egg Hatch Distance"
-                ]
-            },
-            "is_local_time": true,
-            "start_time": "2026-12-15T10:00:00",
-            "end_time": "2026-12-21T20:00:00",
-            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nTrainers may receive the weekly or daily version. Choose Explore, Catch, or Battle to determine your Timed Research tasks and bonus."
-        },
-        {
-            "title": "Choose Your Path: Daydream Destinations (January 12, 2027)",
-            "article_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-            "category": "Choose Your Path",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-12T10:00:00",
-            "end_time": "2027-01-18T20:00:00",
-            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week.\nYou may have different research opportunities than other Trainers."
-        },
-        {
-            "title": "Choose Your Path: Daydream Destinations (January 26, 2027)",
-            "article_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-            "category": "Choose Your Path",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-26T10:00:00",
-            "end_time": "2027-02-01T20:00:00",
-            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week.\nYou may have different research opportunities than other Trainers."
-        },
-        {
-            "title": "Choose Your Path: Daydream Destinations (February 16, 2027)",
-            "article_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-            "category": "Choose Your Path",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-02-16T10:00:00",
-            "end_time": "2027-02-21T20:00:00",
-            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week.\nYou may have different research opportunities than other Trainers."
-        }
-    ],
-    "Max Mondays": [
-        {
-            "title": "Dynamax Alolan Sandshrew during Max Monday",
-            "article_url": "https://leekduck.com/events/max-mondays-2026-12-21/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-            "category": "Max Mondays",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-21T06:00:00",
-            "end_time": "2026-12-21T21:00:00",
-            "description": "Dynamax Alolan Sandshrew may appear in Max Battles from December 21, 2026 through December 27, 2026.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 21, 2026, the featured Dynamax Pokémon is Alolan Sandshrew.\n- Alolan Sandshrew"
-        },
-        {
-            "title": "Dynamax Magikarp during Max Monday",
-            "article_url": "https://leekduck.com/events/max-mondays-2026-12-28/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-            "category": "Max Mondays",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-28T06:00:00",
-            "end_time": "2026-12-28T21:00:00",
-            "description": "Dynamax Magikarp may appear in Max Battles from December 28, 2026 through January 3, 2027.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 28, 2026, the featured Dynamax Pokémon is Magikarp.\n- Magikarp"
-        },
-        {
-            "title": "Dynamax Roggenrola during Max Monday",
-            "article_url": "https://leekduck.com/events/max-mondays-2027-01-04/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-            "category": "Max Mondays",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-04T06:00:00",
-            "end_time": "2027-01-04T21:00:00",
-            "description": "Dynamax Roggenrola may appear in Max Battles from January 4, 2027 through January 10, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Roggenrola"
-        },
-        {
-            "title": "Dynamax Slowpoke during Max Monday",
-            "article_url": "https://leekduck.com/events/max-mondays-2027-01-11/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-            "category": "Max Mondays",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-11T06:00:00",
-            "end_time": "2027-01-11T21:00:00",
-            "description": "Dynamax Slowpoke may appear in Max Battles from January 11, 2027 through January 17, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Slowpoke"
-        },
-        {
-            "title": "Dynamax Mareanie during Max Monday",
-            "article_url": "https://leekduck.com/events/max-mondays-2027-01-18/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-            "category": "Max Mondays",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-18T06:00:00",
-            "end_time": "2027-01-18T21:00:00",
-            "description": "Dynamax Mareanie may appear in Max Battles from January 18, 2027 through January 24, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Mareanie"
-        },
-        {
-            "title": "Dynamax Trapinch during Max Monday",
-            "article_url": "https://leekduck.com/events/max-mondays-2027-01-25/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-            "category": "Max Mondays",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-25T06:00:00",
-            "end_time": "2027-01-25T21:00:00",
-            "description": "Dynamax Trapinch may appear in Max Battles from January 25, 2027 through January 31, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Trapinch"
-        }
-    ],
     "GO Battle League": [
         {
             "title": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
@@ -1734,6 +1614,63 @@
             "description": "Complete daily Timed Research in the Events tab to earn up to 27,000 XP per day. Pokémon GO announced a total of 540,000 XP across 20 days.\nComplete each day’s tasks and claim the rewards before 10:00 a.m. local time the next day."
         }
     ],
+    "Max Mondays": [
+        {
+            "title": "Dynamax Magikarp during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2026-12-28/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-28T06:00:00",
+            "end_time": "2026-12-28T21:00:00",
+            "description": "Dynamax Magikarp may appear in Max Battles from December 28, 2026 through January 3, 2027.\nThese Dynamax Pokémon may appear in Max Battles throughout Daydream Destinations. Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\nOn December 28, 2026, the featured Dynamax Pokémon is Magikarp.\n- Magikarp"
+        },
+        {
+            "title": "Dynamax Roggenrola during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2027-01-04/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-04T06:00:00",
+            "end_time": "2027-01-04T21:00:00",
+            "description": "Dynamax Roggenrola may appear in Max Battles from January 4, 2027 through January 10, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Roggenrola"
+        },
+        {
+            "title": "Dynamax Slowpoke during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2027-01-11/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-11T06:00:00",
+            "end_time": "2027-01-11T21:00:00",
+            "description": "Dynamax Slowpoke may appear in Max Battles from January 11, 2027 through January 17, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Slowpoke"
+        },
+        {
+            "title": "Dynamax Mareanie during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2027-01-18/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-18T06:00:00",
+            "end_time": "2027-01-18T21:00:00",
+            "description": "Dynamax Mareanie may appear in Max Battles from January 18, 2027 through January 24, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Mareanie"
+        },
+        {
+            "title": "Dynamax Trapinch during Max Monday",
+            "article_url": "https://leekduck.com/events/max-mondays-2027-01-25/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+            "category": "Max Mondays",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-25T06:00:00",
+            "end_time": "2027-01-25T21:00:00",
+            "description": "Dynamax Trapinch may appear in Max Battles from January 25, 2027 through January 31, 2027.\nDuring Daydream Destinations, Max Battles will be available from 6:00 a.m. to 9:00 p.m. local time on Mondays.\n- Power Spots will refresh more frequently.\n- Additional Power Spots will be active on Mondays compared to the rest of the week.\n- Max Battles will rotate to feature different Dynamax Pokémon.\n- Trapinch"
+        }
+    ],
     "Community Day": [
         {
             "title": "Treecko Community Day Classic",
@@ -2018,6 +1955,41 @@
             "start_time": "2027-01-23T14:00:00",
             "end_time": "2027-01-23T17:00:00",
             "description": "The Gigantamax Toxtricity Max Battle Day event will take place on January 23, 2027 from 2 pm to 5 pm local time."
+        }
+    ],
+    "Choose Your Path": [
+        {
+            "title": "Choose Your Path: Daydream Destinations (January 12, 2027)",
+            "article_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+            "category": "Choose Your Path",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-12T10:00:00",
+            "end_time": "2027-01-18T20:00:00",
+            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week.\nYou may have different research opportunities than other Trainers."
+        },
+        {
+            "title": "Choose Your Path: Daydream Destinations (January 26, 2027)",
+            "article_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+            "category": "Choose Your Path",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-26T10:00:00",
+            "end_time": "2027-02-01T20:00:00",
+            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week.\nYou may have different research opportunities than other Trainers."
+        },
+        {
+            "title": "Choose Your Path: Daydream Destinations (February 16, 2027)",
+            "article_url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
+            "category": "Choose Your Path",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-02-16T10:00:00",
+            "end_time": "2027-02-21T20:00:00",
+            "description": "Choose Your Path Timed Research gives you the freedom to explore Pokémon GO your way during non-event weeks!\nDuring a Choose Your Path Timed Research week, you’ll be able to select one of three paths: Explore, Catch, or Battle. Your choice will shape the Timed Research tasks and bonuses throughout the week.\nYou may have different research opportunities than other Trainers."
         }
     ],
     "Pokémon GO Tour": [

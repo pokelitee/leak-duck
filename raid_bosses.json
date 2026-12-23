@@ -245,20 +245,20 @@
     ],
     "5-Star Raids": [
         {
-            "name": "Ho-Oh",
+            "name": "Lugia",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm250.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm249.icon.png",
             "tier": 5,
             "cp_range": {
-                "min": 2119,
-                "max": 2207
+                "min": 2028,
+                "max": 2115
             },
             "boosted_cp_range": {
-                "min": 2649,
-                "max": 2759
+                "min": 2535,
+                "max": 2645
             },
             "types": [
-                "Fire",
+                "Psychic",
                 "Flying"
             ],
             "is_shadow": false
@@ -285,21 +285,20 @@
     ],
     "Mega Raids": [
         {
-            "name": "Mega Skarmory",
+            "name": "Mega Glalie",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm227.fMEGA.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
             "tier": "Mega Raids",
             "cp_range": {
-                "min": 1139,
-                "max": 1204
+                "min": 1138,
+                "max": 1203
             },
             "boosted_cp_range": {
-                "min": 1424,
-                "max": 1506
+                "min": 1423,
+                "max": 1504
             },
             "types": [
-                "Steel",
-                "Flying"
+                "Ice"
             ],
             "is_shadow": false
         }
