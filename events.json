@@ -272,33 +272,78 @@
                 "research": [
                     {
                         "name": "Abra",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_063_00.png",
-                        "shiny_available": true
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_063_00.png",
+                        "shiny_available": false
                     },
                     {
                         "name": "Aipom",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_190_00.png",
-                        "shiny_available": true
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_190_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Alolan Marowak",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_105_61.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Delphox",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_655_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Donphan",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_232_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Emolga",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_587_00.png",
+                        "shiny_available": false
                     },
                     {
                         "name": "Galarian Mr. Mime",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_122_31.png",
-                        "shiny_available": true
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_122_31.png",
+                        "shiny_available": false
                     },
                     {
                         "name": "Gardevoir",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_282_00.png",
-                        "shiny_available": true
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_282_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Girafarig",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_203_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Grumpig",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_326_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Machamp",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_068_00.png",
+                        "shiny_available": false
                     },
                     {
                         "name": "Mamoswine",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_473_00.png",
-                        "shiny_available": true
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_473_00.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Medicham",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_308_00.png",
+                        "shiny_available": false
                     },
                     {
                         "name": "Popplio",
-                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
-                        "shiny_available": true
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png",
+                        "shiny_available": false
+                    },
+                    {
+                        "name": "Pyroar",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_668_00.png",
+                        "shiny_available": false
                     }
                 ],
                 "shiny": [
@@ -313,8 +358,33 @@
                         "shiny_available": true
                     },
                     {
+                        "name": "Alakazam",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_065_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Ambipom",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_424_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Brionne",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm729.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Kadabra",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_064_00_shiny.png",
+                        "shiny_available": true
+                    },
+                    {
                         "name": "Popplio",
                         "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.s.icon.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Primarina",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm730.s.icon.png",
                         "shiny_available": true
                     }
                 ]

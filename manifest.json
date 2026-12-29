@@ -16,9 +16,9 @@
             "updated_at": "2026-12-14T10:47:06Z"
         },
         "events.json": {
-            "sha256": "8a1309028bee6ae42b084aaba513ee5ad9f8522e9e0f4c4f06bb870539f76ba8",
-            "size": 209035,
-            "updated_at": "2026-12-28T19:06:26Z"
+            "sha256": "b08bc6835d1f822df7490cc18acbd4419b429a2a68e346a359163c2e89f080aa",
+            "size": 212640,
+            "updated_at": "2026-12-29T02:27:21Z"
         },
         "raid_bosses.json": {
             "sha256": "2574c76fd33c1a9f0e6714d19ea91ec7db7cc6f415c7cc8ffd0e647432984ad6",
@@ -26,9 +26,9 @@
             "updated_at": "2026-12-23T17:22:20Z"
         },
         "research_tasks.json": {
-            "sha256": "1f9733d13bcc4d107d98b2b1cb54fb02b3988b12c9f93914a90527256ec427e3",
-            "size": 94659,
-            "updated_at": "2026-12-28T01:11:08Z"
+            "sha256": "499bbcc2b7ed7d3549b2d0c29eb72aa95e638c00d2ced744a30e5e0089145f6c",
+            "size": 96282,
+            "updated_at": "2026-12-29T02:27:21Z"
         },
         "rocket_lineups.json": {
             "sha256": "8a7c6e87375a7204df8c937d7aaf3de17d9195db1cf70e627da8c3bae5e0a80d",
