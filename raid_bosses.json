@@ -112,6 +112,119 @@
             "is_shadow": true
         }
     ],
+    "3-Star Raids": [
+        {
+            "name": "Alolan Raichu",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.fALOLA.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 1238,
+                "max": 1306
+            },
+            "boosted_cp_range": {
+                "min": 1548,
+                "max": 1633
+            },
+            "types": [
+                "Electric",
+                "Psychic"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Primeape",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm57.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 1239,
+                "max": 1307
+            },
+            "boosted_cp_range": {
+                "min": 1549,
+                "max": 1634
+            },
+            "types": [
+                "Fighting"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Absol",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm359.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 1370,
+                "max": 1443
+            },
+            "boosted_cp_range": {
+                "min": 1712,
+                "max": 1805
+            },
+            "types": [
+                "Dark"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Shadow Onix",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm95.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 541,
+                "max": 629
+            },
+            "boosted_cp_range": {
+                "min": 677,
+                "max": 787
+            },
+            "types": [
+                "Rock",
+                "Ground"
+            ],
+            "is_shadow": true
+        },
+        {
+            "name": "Shadow Lapras",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm131.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 1377,
+                "max": 1509
+            },
+            "boosted_cp_range": {
+                "min": 1721,
+                "max": 1886
+            },
+            "types": [
+                "Water",
+                "Ice"
+            ],
+            "is_shadow": true
+        },
+        {
+            "name": "Shadow Stantler",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm234.icon.png",
+            "tier": 3,
+            "cp_range": {
+                "min": 1118,
+                "max": 1236
+            },
+            "boosted_cp_range": {
+                "min": 1398,
+                "max": 1546
+            },
+            "types": [
+                "Normal"
+            ],
+            "is_shadow": true
+        }
+    ],
     "5-Star Raids": [
         {
             "name": "Lugia",
@@ -170,64 +283,6 @@
                 "Ice"
             ],
             "is_shadow": false
-        }
-    ],
-    "3-Star Raids": [
-        {
-            "name": "Shadow Onix",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm95.icon.png",
-            "tier": 3,
-            "cp_range": {
-                "min": 541,
-                "max": 629
-            },
-            "boosted_cp_range": {
-                "min": 677,
-                "max": 787
-            },
-            "types": [
-                "Rock",
-                "Ground"
-            ],
-            "is_shadow": true
-        },
-        {
-            "name": "Shadow Lapras",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm131.icon.png",
-            "tier": 3,
-            "cp_range": {
-                "min": 1377,
-                "max": 1509
-            },
-            "boosted_cp_range": {
-                "min": 1721,
-                "max": 1886
-            },
-            "types": [
-                "Water",
-                "Ice"
-            ],
-            "is_shadow": true
-        },
-        {
-            "name": "Shadow Stantler",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm234.icon.png",
-            "tier": 3,
-            "cp_range": {
-                "min": 1118,
-                "max": 1236
-            },
-            "boosted_cp_range": {
-                "min": 1398,
-                "max": 1546
-            },
-            "types": [
-                "Normal"
-            ],
-            "is_shadow": true
         }
     ]
 }
