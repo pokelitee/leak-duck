@@ -16,14 +16,14 @@
             "updated_at": "2026-12-14T10:47:06Z"
         },
         "events.json": {
-            "sha256": "b08bc6835d1f822df7490cc18acbd4419b429a2a68e346a359163c2e89f080aa",
-            "size": 212640,
-            "updated_at": "2026-12-29T02:27:21Z"
+            "sha256": "1afc5e37f5023ebbfe8e70b6562cad2cbbdded21150e14ab1e0dbf310d11391f",
+            "size": 198989,
+            "updated_at": "2026-12-31T18:48:58Z"
         },
         "raid_bosses.json": {
-            "sha256": "1d26e9cb96dfd42e08b1a29087e2d56c60330353018b55417146d2ef66e13b77",
-            "size": 8003,
-            "updated_at": "2026-12-30T07:56:55Z"
+            "sha256": "85df4c3352508c0c30168c62f38319f7f5b27126f9734eb8b0f3a333d110fc6e",
+            "size": 9171,
+            "updated_at": "2026-12-31T18:48:58Z"
         },
         "research_tasks.json": {
             "sha256": "5df28413301b69b29becdefee1f3f3d75d88163f2dc305944859d666d36089db",

@@ -114,57 +114,59 @@
     ],
     "3-Star Raids": [
         {
-            "name": "Alolan Raichu",
+            "name": "Galarian Mr. Mime",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.fALOLA.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm122.fGALARIAN.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1238,
-                "max": 1306
+                "min": 1117,
+                "max": 1181
             },
             "boosted_cp_range": {
-                "min": 1548,
-                "max": 1633
+                "min": 1396,
+                "max": 1477
             },
             "types": [
-                "Electric",
+                "Ice",
                 "Psychic"
             ],
             "is_shadow": false
         },
         {
-            "name": "Primeape",
+            "name": "Aggron",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm57.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm306.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1239,
-                "max": 1307
+                "min": 1636,
+                "max": 1714
             },
             "boosted_cp_range": {
-                "min": 1549,
-                "max": 1634
+                "min": 2045,
+                "max": 2143
             },
             "types": [
-                "Fighting"
+                "Steel",
+                "Rock"
             ],
             "is_shadow": false
         },
         {
-            "name": "Absol",
+            "name": "Hisuian Avalugg",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm359.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm713.fHISUIAN.icon.png",
             "tier": 3,
             "cp_range": {
-                "min": 1370,
-                "max": 1443
+                "min": 1892,
+                "max": 1975
             },
             "boosted_cp_range": {
-                "min": 1712,
-                "max": 1805
+                "min": 2365,
+                "max": 2469
             },
             "types": [
-                "Dark"
+                "Ice",
+                "Rock"
             ],
             "is_shadow": false
         },
@@ -227,20 +229,57 @@
     ],
     "5-Star Raids": [
         {
-            "name": "Lugia",
+            "name": "Tornadus (Therian)",
             "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm249.icon.png",
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm641.fTHERIAN.icon.png",
             "tier": 5,
             "cp_range": {
-                "min": 2028,
-                "max": 2115
+                "min": 1756,
+                "max": 1837
             },
             "boosted_cp_range": {
-                "min": 2535,
-                "max": 2645
+                "min": 2196,
+                "max": 2296
             },
             "types": [
-                "Psychic",
+                "Flying"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Thundurus (Therian)",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm642.fTHERIAN.icon.png",
+            "tier": 5,
+            "cp_range": {
+                "min": 2002,
+                "max": 2091
+            },
+            "boosted_cp_range": {
+                "min": 2503,
+                "max": 2614
+            },
+            "types": [
+                "Electric",
+                "Flying"
+            ],
+            "is_shadow": false
+        },
+        {
+            "name": "Landorus (Therian)",
+            "shiny_available": true,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm645.fTHERIAN.icon.png",
+            "tier": 5,
+            "cp_range": {
+                "min": 2151,
+                "max": 2241
+            },
+            "boosted_cp_range": {
+                "min": 2688,
+                "max": 2801
+            },
+            "types": [
+                "Ground",
                 "Flying"
             ],
             "is_shadow": false
@@ -267,20 +306,20 @@
     ],
     "Mega Raids": [
         {
-            "name": "Mega Glalie",
-            "shiny_available": true,
-            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
+            "name": "Mega Falinks",
+            "shiny_available": false,
+            "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm870.fMEGA.icon.png",
             "tier": "Mega Raids",
             "cp_range": {
-                "min": 1138,
-                "max": 1203
+                "min": 1278,
+                "max": 1347
             },
             "boosted_cp_range": {
-                "min": 1423,
-                "max": 1504
+                "min": 1598,
+                "max": 1683
             },
             "types": [
-                "Ice"
+                "Fighting"
             ],
             "is_shadow": false
         }
