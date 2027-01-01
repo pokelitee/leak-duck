@@ -1,61 +1,4 @@
 {
-    "Raid Hour": [
-        {
-            "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20261230/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-30T18:00:00",
-            "end_time": "2026-12-30T19:00:00",
-            "description": "A Raid Hour featuring Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) is scheduled from 6:00 p.m. to 7:00 p.m. local time. During this hour there will be an increased number of five-star raids."
-        },
-        {
-            "title": "Mega Latios Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20270106/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-06T18:00:00",
-            "end_time": "2027-01-06T19:00:00",
-            "description": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
-        },
-        {
-            "title": "Mega Latias Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20270113/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-13T18:00:00",
-            "end_time": "2027-01-13T19:00:00",
-            "description": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
-        },
-        {
-            "title": "Raikou, Entei, and Suicune Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20270120/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-20T18:00:00",
-            "end_time": "2027-01-20T19:00:00",
-            "description": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
-        },
-        {
-            "title": "Reshiram Raid Hour",
-            "article_url": "https://leekduck.com/events/raidhour20270127/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-            "category": "Raid Hour",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2027-01-27T18:00:00",
-            "end_time": "2027-01-27T19:00:00",
-            "description": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
-        }
-    ],
     "Pokémon Spotlight Hour": [
         {
             "title": "Plusle and Minun Spotlight Hour",
@@ -168,6 +111,53 @@
             "description": "Stunky will appear more frequently in the wild from 6:00 p.m. to 7:00 p.m. local time on January 28. The special bonus is 2× Catch XP."
         }
     ],
+    "Timed Research": [
+        {
+            "title": "Pokémon GO and Duolingo Timed Research",
+            "article_url": "https://leekduck.com/events/duolingo-timed-research-2026/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
+            "category": "Timed Research",
+            "details": {
+                "research": [
+                    {
+                        "name": "Chatot",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_441_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Lucario",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_448_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Meowth",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_00.png",
+                        "shiny_available": true
+                    },
+                    {
+                        "name": "Pikachu",
+                        "asset_url": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_00.png",
+                        "shiny_available": true
+                    }
+                ]
+            },
+            "is_local_time": true,
+            "start_time": "2026-11-17T10:00:00",
+            "end_time": "2026-12-31T23:59:00",
+            "description": "Pokémon GO and Duolingo are teaming up! Do at least one Duolingo lesson a day for seven days to earn an offer code for Timed Research in Pokémon GO. Complete the research to earn XP, Stardust, and encounters with Pikachu, Meowth, Chatot, and Lucario that have a Special Background.\nDuo’s Pokémon Party, the limited-time Duolingo quest, starts on Tuesday, November 17, 2026, at 10:00 a.m. JST (Monday, November 16, at 5:00 p.m. PST)."
+        },
+        {
+            "title": "Earn XP Every Day",
+            "article_url": "https://leekduck.com/events/earn-xp-every-day/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+            "category": "Timed Research",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2026-12-15T10:00:00",
+            "end_time": "2027-01-03T10:00:00",
+            "description": "Complete daily Timed Research in the Events tab to earn up to 27,000 XP per day. Pokémon GO announced a total of 540,000 XP across 20 days.\nComplete each day’s tasks and claim the rewards before 10:00 a.m. local time the next day."
+        }
+    ],
     "Community Day": [
         {
             "title": "Treecko Community Day Classic",
@@ -267,19 +257,6 @@
             "start_time": "2027-02-06T14:00:00",
             "end_time": "2027-02-06T17:00:00",
             "description": "The February Community Day event will take place on February 6, 2027 from 2 pm to 5 pm. Stay tuned for more details."
-        }
-    ],
-    "Timed Research": [
-        {
-            "title": "Earn XP Every Day",
-            "article_url": "https://leekduck.com/events/earn-xp-every-day/",
-            "banner_url": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
-            "category": "Timed Research",
-            "details": {},
-            "is_local_time": true,
-            "start_time": "2026-12-15T10:00:00",
-            "end_time": "2027-01-03T10:00:00",
-            "description": "Complete daily Timed Research in the Events tab to earn up to 27,000 XP per day. Pokémon GO announced a total of 540,000 XP across 20 days.\nComplete each day’s tasks and claim the rewards before 10:00 a.m. local time the next day."
         }
     ],
     "Event": [
@@ -1511,6 +1488,52 @@
             "start_time": "2027-01-27T06:00:00",
             "end_time": "2027-02-02T22:00:00",
             "description": "Reshiram will appear in five-star raid battles from January 27, 2027 through February 2, 2027.\nRaid bosses change at 6:00 a.m. local time.\nReshiram Raid Hour will take place on January 27 from 6:00 p.m. to 7:00 p.m. local time."
+        }
+    ],
+    "Raid Hour": [
+        {
+            "title": "Mega Latios Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270106/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-06T18:00:00",
+            "end_time": "2027-01-06T19:00:00",
+            "description": "A Raid Hour featuring Mega Latios is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+        },
+        {
+            "title": "Mega Latias Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270113/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-13T18:00:00",
+            "end_time": "2027-01-13T19:00:00",
+            "description": "A Raid Hour featuring Mega Latias is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in Mega Raids during this hour."
+        },
+        {
+            "title": "Raikou, Entei, and Suicune Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270120/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-20T18:00:00",
+            "end_time": "2027-01-20T19:00:00",
+            "description": "A Raid Hour featuring Raikou, Entei, and Suicune is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
+        },
+        {
+            "title": "Reshiram Raid Hour",
+            "article_url": "https://leekduck.com/events/raidhour20270127/",
+            "banner_url": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+            "category": "Raid Hour",
+            "details": {},
+            "is_local_time": true,
+            "start_time": "2027-01-27T18:00:00",
+            "end_time": "2027-01-27T19:00:00",
+            "description": "A Raid Hour featuring Reshiram is scheduled from 6:00 p.m. to 7:00 p.m. local time. The featured Pokémon will appear more frequently in five-star raids during this hour."
         }
     ],
     "Raid Day": [
